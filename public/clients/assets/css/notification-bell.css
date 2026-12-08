@@ -1,0 +1,6 @@
+.site-header .header-actions .notification-bell{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;border:1px solid #e5c9b8;border-radius:12px;background:#f7ece4;color:#a7472a;text-decoration:none;transition:background .15s,border-color .15s}
+.site-header .notification-bell>i{font-size:20px;line-height:1}
+.site-header .header-actions .notification-bell:hover,.site-header .notification-bell[aria-current=page]{background:#efddcf;border-color:#c58f72}
+.site-header .notification-bell:focus-visible{outline:3px solid #a7472a;outline-offset:3px}
+.site-header .notification-badge{position:absolute;top:-6px;right:-7px;display:flex;align-items:center;justify-content:center;min-width:21px;height:21px;box-sizing:border-box;padding:0 5px;border:2px solid #fff;border-radius:20px;background:#a7472a;color:#fff;font-size:10px;font-weight:700;line-height:1;white-space:nowrap}
+@media(max-width:480px){.site-header .header-actions>.button.small{display:none}}

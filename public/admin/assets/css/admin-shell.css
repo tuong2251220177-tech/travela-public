@@ -1,0 +1,79 @@
+body.admin-theme{--shell-width:250px}
+body.admin-theme .container.body .main_container>.right_col{margin-left:var(--shell-width)!important;width:auto;min-width:0}
+body.admin-theme .main_container>.shell-header{margin-left:var(--shell-width);width:auto;min-width:0;position:sticky;top:0}
+.admin-theme .shell-sidebar{position:fixed;inset:0 auto 0 0;width:var(--shell-width);height:100vh;height:100dvh;z-index:1040;display:flex;flex-direction:column;background:#fcfaf7;border-right:1px solid #e7ded5;color:#3c332c}
+.admin-theme .shell-sidebar{background:#29211d;border-right-color:#493a31;color:#f5ede5}
+.admin-theme .shell-sidebar .shell-brand{color:#ddc4af!important}
+.shell-sidebar .travela-pa1-logo,.shell-sidebar .travela-pa1-mark{filter:brightness(0) invert(1)}
+.admin-theme .shell-sidebar .shell-profile{background:#352a24;border-color:#554237;color:#fff6ee}
+.admin-theme .shell-sidebar .shell-profile small,.admin-theme .shell-sidebar .shell-group h2{color:#c9b5a5}
+.admin-theme .shell-sidebar .shell-menu{scrollbar-color:#826550 #29211d}
+.admin-theme .shell-sidebar .shell-link{color:#eee1d6}
+.admin-theme .shell-sidebar .shell-link:hover{background:#443329;color:#fff}
+.admin-theme .shell-sidebar .shell-link.is-active{background:#a7472a;color:#fff;box-shadow:inset 3px 0 #efc29f}
+.admin-theme .shell-sidebar .shell-submenu{border-color:#654c3d;background:#29211d}
+.admin-theme .shell-sidebar .shell-submenu a{color:#ddc8b7}
+.admin-theme .shell-sidebar .shell-submenu a:hover,.admin-theme .shell-sidebar .shell-submenu a[aria-current]{background:#49352a;color:#fff}
+.admin-theme .shell-sidebar .shell-utilities{background:#241c18;border-top-color:#493a31}
+.admin-theme .shell-sidebar .shell-logout{color:#ffb49a}
+.admin-theme .shell-sidebar #shell-close{color:#eee1d6}
+.admin-theme .shell-sidebar #shell-close:hover{background:#443329;border-color:#654c3d;color:#fff}
+body.admin-theme .shell-sidebar :focus-visible{outline:2px solid #efc29f;outline-offset:2px}
+.admin-theme.shell-collapsed .shell-sidebar .shell-group{border-color:#493a31}
+.shell-sidebar *,.shell-header *{box-sizing:border-box}
+.shell-sidebar a,.shell-header a{color:inherit;text-decoration:none}
+.shell-brand-row{display:flex;align-items:center;justify-content:space-between;padding:22px 18px 16px;flex-shrink:0}
+.shell-brand{display:flex;align-items:center;gap:10px;font:700 25px Georgia,serif;color:#a7472a!important}
+.shell-brand small{display:block;margin-top:5px;font:10px Arial,sans-serif;letter-spacing:1px}
+.shell-brand .travela-brand-mark{display:inline-block;flex:0 0 36px;width:36px;height:36px;border-radius:50%;background-image:url('/clients/assets/images/brand/travela-logo.svg');background-size:315.08% auto;background-position:21.17% 50%;background-repeat:no-repeat}
+.shell-profile{display:flex;gap:12px;align-items:center;margin:0 14px 16px;padding:12px;background:white;border:1px solid #e7ded5;border-radius:10px;flex-shrink:0;min-width:0}
+.shell-profile img,.shell-account img{width:38px;height:38px;object-fit:cover;border-radius:50%}
+.shell-profile .shell-label{min-width:0}.shell-profile strong{display:block;overflow-wrap:anywhere;font-size:14px}.shell-profile small,.shell-account small{display:block;color:#817469;font-size:12px;margin-top:3px}
+.shell-menu{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 12px 16px;scrollbar-width:thin;scrollbar-color:#d6c9bd transparent;overscroll-behavior:contain}
+.shell-group{margin-bottom:20px}.shell-group h2{font:600 11px/1.5 "Plus Jakarta Sans",sans-serif;text-transform:uppercase;letter-spacing:1px;color:#8b7d70;margin:12px 10px 8px}
+.admin-theme .shell-link{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:10px;margin:3px 0;border:0;border-radius:8px;background:transparent;color:#51473d;text-align:left;font:500 14px/1.5 "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.shell-link>.fa{font-size:18px;flex:0 0 22px;text-align:center}.shell-link .shell-label{flex:1}.shell-link .shell-chevron{flex:0 0 12px;font-size:14px}
+.admin-theme .shell-link:hover{background:#f2eae2;color:#a7472a}.admin-theme .shell-link.is-active{background:#a7472a;color:white}
+.shell-submenu{margin:6px 0 8px 21px;padding-left:14px;border-left:1px solid #ded2c6}.shell-submenu a{display:block;padding:10px 7px;font-size:14px;color:#716356}.shell-submenu a[aria-current],.shell-submenu a:hover{color:#a7472a;background:#f4eee8;border-radius:6px}
+.shell-utilities{flex-shrink:0;padding:8px 12px;border-top:1px solid #e7ded5;background:#fcfaf7}.shell-utilities .shell-link{min-height:38px;padding:7px 10px;font-size:13px}
+.admin-theme .shell-logout{color:#a43725}
+.admin-theme .shell-header{height:72px;display:flex;align-items:center;gap:18px;padding:0 26px;background:white;border-bottom:1px solid #e7ded5;position:relative;z-index:1030;color:#51473d}
+.shell-breadcrumb{display:flex;align-items:center;gap:12px;font-size:14px;min-width:0}.shell-breadcrumb span{color:#c8b9ac}.shell-breadcrumb strong{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#a7472a}
+.shell-header-actions{display:flex;align-items:center;gap:12px;margin-left:auto}
+.shell-icon-button,.shell-account,#shell-close{display:flex;align-items:center;justify-content:center;gap:10px;min-width:44px;min-height:44px;border:1px solid transparent;border-radius:9px;background:transparent;color:#756659;cursor:pointer;font-size:18px;position:relative}
+.shell-icon-button:hover,.shell-account:hover,#shell-close:hover,.shell-header button[aria-expanded=true]{background:#f8f3ee;border-color:#e7ded5;color:#a7472a}
+.shell-account{font-size:14px;text-align:left;padding:4px 10px;border-left:1px solid #e7ded5;border-radius:0;max-width:230px}.shell-account>span{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shell-badge{position:absolute;right:-2px;top:0;border:2px solid white;border-radius:20px;padding:1px 5px;background:#a7472a;color:white;font:600 11px/16px Arial,sans-serif}
+.shell-dropdown{position:relative}.shell-panel{position:absolute;right:0;top:calc(100% + 12px);width:360px;background:#fffdfb;border:1px solid #e7ded5;border-radius:12px;box-shadow:0 12px 32px #352a231c;overflow:auto;max-height:min(600px,calc(100dvh - 90px));color:#3c332c}
+.shell-panel h2{font-size:16px;font-weight:600;margin:0;padding:20px;border-bottom:1px solid #eee6df;overflow-wrap:anywhere}.shell-panel h2 small{display:block;font-size:12px;color:#a7472a;margin-top:6px}
+.shell-panel .shell-preview{display:block;width:100%;padding:16px 20px;border:0;border-bottom:1px solid #eee6df;text-align:left;background:transparent;color:#51473d;font:13px/1.7 "Plus Jakarta Sans",sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.shell-preview strong,.shell-preview span,.shell-preview small{display:block}.shell-preview strong{font-size:14px}.shell-preview small{color:#83776c;font-size:11px;margin-top:6px}
+.shell-panel .shell-preview.is-unread{background:#fbf1e8;border-left:3px solid #a7472a}.shell-panel .shell-preview:hover{background:#f4eae1}
+.shell-panel-all{display:block;padding:16px;text-align:center;font-size:13px;color:#a7472a!important}.shell-empty{padding:22px;margin:0;font-size:14px}
+.shell-account-panel{width:260px}.shell-account-panel>a{display:flex;align-items:center;gap:12px;padding:13px 20px;font-size:14px}.shell-account-panel>a:hover{background:#f5eee7}.shell-account-panel>a:last-child{border-top:1px solid #eee6df}
+.shell-sidebar [hidden],.shell-header [hidden],.shell-backdrop[hidden]{display:none!important}
+body.admin-theme .shell-sidebar :focus-visible,body.admin-theme .shell-header :focus-visible{outline:2px solid #a7472a;outline-offset:2px}
+body.admin-theme .shell-header .shell-account{border:1px solid transparent;border-radius:9px}
+body.admin-theme .shell-header .shell-account:focus{outline:2px solid #a7472a;outline-offset:2px;background:#f8f3ee}
+body.admin-theme .shell-header .shell-account:hover,body.admin-theme .shell-header .shell-account[aria-expanded=true]{border-color:#dfb59f;background:#f8f3ee}
+#shell-close{display:none}.shell-backdrop{position:fixed;inset:0;z-index:1035;background:#241b1666;border:0}
+@media(min-width:992px){
+body.admin-theme.shell-collapsed{--shell-width:76px}
+.shell-collapsed .shell-sidebar .shell-label,.shell-collapsed .shell-group h2,.shell-collapsed .shell-chevron{display:none}
+.shell-collapsed .shell-brand-row{padding:20px;justify-content:center}.shell-collapsed .shell-profile{padding:0;margin:0 auto 18px;border:0;background:transparent}
+.shell-collapsed .shell-menu{padding:0 10px 12px}.shell-collapsed .shell-group{border-bottom:1px solid #e7ded5;padding-bottom:10px;margin-bottom:10px}
+.shell-collapsed .shell-link{justify-content:center;padding:10px}.shell-collapsed .shell-utilities{padding:8px}
+.shell-collapsed .shell-submenu{position:fixed;left:80px;top:var(--shell-submenu-top,180px);width:210px;margin:0;padding:10px;background:#fffdfb;box-shadow:0 8px 25px #352a2320;border:1px solid #e7ded5;border-radius:10px}
+}
+@media(max-width:991px){
+body.admin-theme .container.body .main_container>.right_col{margin-left:0!important}
+body.admin-theme .main_container>.shell-header{margin-left:0;padding:0 16px;gap:10px}
+.admin-theme .shell-sidebar{width:min(300px,calc(100vw - 40px));transform:translateX(-100%);visibility:hidden}
+.admin-theme.shell-mobile-open .shell-sidebar{transform:none;visibility:visible}
+body.shell-mobile-open{overflow:hidden}#shell-close{display:flex}
+.shell-breadcrumb{display:none}.shell-header-actions{gap:6px}
+.shell-panel{position:fixed;top:76px;right:12px;width:min(360px,calc(100vw - 24px))}
+.shell-account>span{display:none}.shell-account{padding:4px 6px}.shell-account img{width:32px;height:32px}
+}
+@media print{.shell-sidebar,.shell-header,.shell-backdrop{display:none!important}body.admin-theme .container.body .main_container>.right_col{margin:0!important}}
+@media(max-height:550px){.shell-brand-row{padding-top:10px;padding-bottom:10px}.shell-profile{display:none}.shell-utilities{display:flex;gap:4px}.shell-utilities .shell-link{justify-content:center;min-width:0}.shell-utilities .shell-label{display:none}}

@@ -1,0 +1,180 @@
+body.pastel-booking { --ink: #25211e; --primary: #a7472a; --muted: #746b64; --line: #e7e0d9; background: #faf8f5; color: var(--ink); }
+.pastel-booking .shell { max-width: 1280px; }
+.pastel-booking .brand .travela-brand-mark { filter: grayscale(1) sepia(1) saturate(3) hue-rotate(335deg); }
+.pastel-booking .brand,
+.pastel-booking h1,
+.pastel-booking .booking-header,
+.pastel-booking .summary-heading { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+.pastel-booking .site-header { background: #faf8f5; border-color: #e7e0d9; }
+.pastel-booking .page-breadcrumb { color: #746b64; font-size: 12px; padding-block: 26px 22px; }
+.pastel-booking .checkout-heading .eyebrow { display: block; color: #a7472a; font-size: 10px; letter-spacing: 1.5px; }
+.pastel-booking .checkout-heading h1 { font-size: 38px; line-height: 1.3; margin: 10px 0; }
+.pastel-booking .checkout-heading p { font-size: 14px; color: #746b64; }
+.pastel-booking .checkout-steps { padding: 20px 24px; border: 1px solid #eee7e0; border-radius: 6px; margin: 20px 0 36px; }
+.pastel-booking .checkout-steps li { color: #81766c; font-size: 13px; }
+.pastel-booking .checkout-steps li span { border-radius: 4px; background: #f1ece6; color: #746b64; }
+.pastel-booking .checkout-steps li[aria-current] { color: #30271f; font-weight: 700; }
+.pastel-booking .checkout-steps li[aria-current] span { background: #a7472a; color: #fff; box-shadow: none; }
+.pastel-booking .checkout-steps li:not(:last-child):after { background: #e7e0d9; }
+.pastel-booking .booking-container { grid-template-columns: minmax(0, 1fr) 355px; gap: 32px; }
+.pastel-booking .booking-info { counter-reset: checkout-section; }
+.pastel-booking .checkout-card { border: 1px solid #eee7e0; border-radius: 8px; padding: 28px; margin-bottom: 24px; }
+.pastel-booking .checkout-card:before { counter-increment: checkout-section; content: 'BƯỚC 0' counter(checkout-section); display: block; font-size: 10px; color: #a7472a; letter-spacing: 1.4px; margin-bottom: 10px; }
+.pastel-booking .booking-header { color: #30271f; font-size: 24px; line-height: 1.4; }
+.pastel-booking .booking-header i { padding: 0; background: transparent; color: #a7472a; border-radius: 0; }
+.pastel-booking .section-caption { color: #746b64; font-size: 13px; line-height: 1.8; }
+.pastel-booking .passenger-card { background: #faf8f5; border: 1px solid #e7e0d9; border-radius: 6px; padding: 20px; gap: 18px; }
+.pastel-booking .passenger-card:first-child { background: transparent; }
+.pastel-booking .passenger-card h3 { grid-column: 1; align-self: center; font-size: 14px; color: #47382d; }
+.pastel-booking .passenger-collapse { justify-self: end; border: 0; background: transparent; color: #a7472a; padding: 6px 0; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; }
+.pastel-booking .passenger-collapsed > .form-group { display: none; }
+.pastel-booking .form-group label { color: #5d5147; font-size: 13px; }
+.pastel-booking .form-group input:not([type=checkbox]):not([type=radio]),
+.pastel-booking .form-group .passenger-document-select,
+.pastel-booking .pickup-service-fields .form-control { background-color: #f5f1ed; color: #332b25; border: 1px solid #e5ddd5; border-radius: 5px; font-size: 14px; min-height: 46px; box-shadow: none; }
+.pastel-booking .form-group .passenger-document-select { background-image: none; appearance: auto; }
+.pastel-booking input::placeholder,
+.pastel-booking textarea::placeholder { color: #8a7e73; }
+.pastel-booking .form-group small { font-size: 12px; color: #81766c; line-height: 1.7; }
+.pastel-booking input,
+.pastel-booking select { accent-color: #a7472a; }
+.pastel-booking input:focus-visible,
+.pastel-booking select:focus-visible,
+.pastel-booking textarea:focus-visible,
+.pastel-booking button:focus-visible,
+.pastel-booking a:focus-visible { outline: 2px solid #c65d3b; outline-offset: 3px; }
+.pastel-booking .quantity-selector { background: #f5f1ed; border-radius: 6px; padding: 16px; }
+.pastel-booking .input__quanlity { border-radius: 5px; }
+.pastel-booking .quantity-btn { background: #f1e5da; color: #974329; }
+.pastel-booking .passenger-excel-import { background: #faf6ef; border: 1px dashed #d8bb9f; border-radius: 6px; font-size: 13px; line-height: 1.8; }
+.pastel-booking input[type=file]::file-selector-button { background: #f1e5da; color: #974329; border-radius: 5px; }
+.pastel-booking .transport-choice-body,
+.pastel-booking .pickup-service-card,
+.pastel-booking .payment-plan-card { border: 1px solid #e5ddd5; border-radius: 6px; box-shadow: none; }
+.pastel-booking .transport-choice input:checked + .transport-choice-body,
+.pastel-booking .pickup-service-choice input:checked + .pickup-service-card,
+.pastel-booking .payment-plan-choice input:checked + .payment-plan-card { border-color: #c65d3b; background: #fbf2eb; box-shadow: none; }
+.pastel-booking .transport-choice input:checked + .transport-choice-body .transport-choice-check,
+.pastel-booking .pickup-service-choice input:checked + .pickup-service-card .pickup-service-check,
+.pastel-booking .payment-plan-choice input:checked + .payment-plan-card .payment-plan-check { background: #a7472a; border-color: #a7472a; color: #fff; }
+.pastel-booking .transport-choice img { height: 125px; background: #faf8f5; }
+.pastel-booking .transport-choice-info { padding: 16px; }
+.pastel-booking .transport-choice-info strong,
+.pastel-booking .pickup-service legend,
+.pastel-booking .pickup-service-card strong,
+.pastel-booking .payment-plan-heading { color: #47382d; }
+.pastel-booking .transport-choice-price,
+.pastel-booking .payment-plan-price,
+.pastel-booking .payment-plan-due strong { color: #a7472a; }
+.pastel-booking .pickup-service-icon { background: #f1e5da; color: #a7472a; }
+.pastel-booking .pickup-service-fields,
+.pastel-booking .booking-pickup-preview,
+.pastel-booking .pickup-service-notice { background: #f5f1ed; border-color: #e5ddd5; border-radius: 6px; }
+.pastel-booking .booking-pickup-preview > strong,
+.pastel-booking .booking-pickup-preview p { color: #5d5147; }
+.pastel-booking .booking-pickup-preview a { color: #a7472a; }
+.pastel-booking .booking-summary { position: sticky; top: 100px; align-self: start; padding: 22px; border: 1px solid #e7e0d9; border-radius: 8px; box-shadow: 0 8px 24px #36251608; max-height: calc(100vh - 120px); overflow-y: auto; scrollbar-width: thin; }
+.pastel-booking .summary-heading { font-size: 24px; color: #30271f; margin-bottom: 18px; }
+.pastel-booking .checkout-tour-image { height: 125px; object-fit: cover; border-radius: 5px; }
+.pastel-booking .summary-section .widget-title { font-size: 16px; color: #30271f; line-height: 1.6; }
+.pastel-booking .summary-section p { font-size: 13px; color: #746b64; line-height: 1.7; }
+.pastel-booking .summary-item { font-size: 13px; color: #5d5147; }
+.pastel-booking .summary-item.total-price { border-color: #e7e0d9; }
+.pastel-booking .summary-item.total-price span:last-child { color: #a7472a; font-size: 24px; }
+.pastel-booking .deposit-notice { background: #f5ede4; color: #746b64; border-radius: 6px; padding: 14px; font-size: 12px; }
+.pastel-booking .deposit-price { color: #a7472a; font-size: 23px; }
+.pastel-booking .order-coupon input { border: 1px solid #e5ddd5; border-radius: 5px; background: #f5f1ed; color: #332b25; }
+.pastel-booking .booking-btn { background: #a7472a; color: #fff; border: 1px solid #a7472a; border-radius: 5px; box-shadow: none; }
+.pastel-booking .booking-btn:hover { background: #87391f; }
+.pastel-booking .order-coupon .booking-btn { border-radius: 5px; font-size: 12px; }
+.pastel-booking .payment-plan-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pastel-booking .payment-plan-choices legend { color: #746b64; }
+.pastel-booking .payment-plan-description { color: #746b64; }
+.pastel-booking .payment-plan-due { border-color: #e7e0d9; }
+.pastel-booking .payment-option { background: #f5f1ed; color: #47382d; border: 1px solid #e5ddd5; border-radius: 6px; }
+.pastel-booking .payment-option:has(input:checked) { background: #fbf2eb; border-color: #c65d3b; }
+.pastel-booking .bank-payment-icon { color: #a7472a; }
+.pastel-booking .bank-transfer-box { background: #f5ede4; border-color: #e5ddd5; color: #5d5147; border-radius: 6px; padding: 18px; }
+.pastel-booking .privacy-checkbox a { color: #a7472a; }
+.pastel-booking .btn-submit-booking { border-radius: 5px; font-size: 15px; min-height: 50px; }
+.pastel-booking .booking-submit-caption { color: #746b64; }
+.pastel-booking .checkout-help { background: #f1ece6; color: #47382d; border-radius: 6px; }
+.pastel-booking .checkout-help p { color: #746b64; }
+.pastel-booking .checkout-help a { color: #a7472a; }
+.pastel-booking .site-footer { background: #191919; }
+.pastel-booking .booking-summary section[aria-label="Mã giảm giá gợi ý"] { background: #faf6ef !important; border-color: #e5ddd5 !important; border-radius: 6px !important; }
+.pastel-booking .coupon-suggestion { border-color: #e5ddd5 !important; }
+.pastel-booking .coupon-suggestion > strong { color: #a7472a !important; }
+.pastel-booking .transport-choice:hover .transport-choice-body,
+.pastel-booking .pickup-service-choice:hover .pickup-service-card,
+.pastel-booking .payment-plan-choice:hover .payment-plan-card { border-color: #c65d3b; }
+.pastel-booking .transport-choice input:focus-visible + .transport-choice-body,
+.pastel-booking .pickup-service-choice input:focus-visible + .pickup-service-card,
+.pastel-booking .payment-plan-choice input:focus-visible + .payment-plan-card { outline: 2px solid #c65d3b; outline-offset: 3px; }
+.pastel-booking .header-actions > .button { display: none; }
+.pastel-booking .site-header .header-actions .notification-bell,
+.pastel-booking .site-header .account-link { background: #f8eee6; border-color: #e4cbbb; color: #a7472a; }
+.pastel-booking .site-header .notification-badge { background: #a7472a; }
+.pastel-booking .site-header .notification-bell:hover { background: #f1e0d3; border-color: #c65d3b; }
+.pastel-booking .site-header .notification-bell:focus-visible { outline-color: #c65d3b; }
+.pastel-booking .transport-choice-check,
+.pastel-booking .pickup-service-check,
+.pastel-booking .payment-plan-check { border-color: #d7bfae; }
+.pastel-booking .pickup-service { border-color: #e7e0d9; }
+.pastel-booking .pickup-service-card small { color: #974329; }
+.pastel-booking .payment-option:has(input:checked) { box-shadow: none; outline: none; }
+.pastel-booking .payment-option:focus-within { outline: 2px solid #c65d3b; outline-offset: 2px; }
+.pastel-booking .passenger-card:first-child { padding: 20px; }
+.pastel-booking .section-caption,
+.pastel-booking .booking-submit-caption,
+.pastel-booking .form-group small,
+.pastel-booking .passenger-excel-import p,
+.pastel-booking .passenger-excel-import small,
+.pastel-booking .pickup-service-card > span,
+.pastel-booking .checkout-payment > p > small { font-size: 13px; line-height: 1.8; color: #746b64; }
+.pastel-booking .passenger-excel-import label { font-size: 13px; }
+.pastel-booking .booking-summary { max-height: none; overflow: visible; top: var(--booking-summary-top, 100px); }
+.pastel-booking .summary-heading { margin-bottom: 12px; font-size: 22px; }
+.pastel-booking .checkout-tour-image { height: 90px; margin-bottom: 12px; }
+.pastel-booking .summary-tour-details > small { color: #81766c; font-size: 10px; letter-spacing: 1px; }
+.pastel-booking .summary-tour-details .widget-title { margin: 6px 0; font-size: 15px; }
+.pastel-booking .summary-date-range { margin: 6px 0; font-size: 12px; }
+.pastel-booking .summary-tour-details .quantityAvailable { font-size: 11px; margin: 6px 0 12px; }
+.pastel-booking .order-summary { margin-block: 12px; }
+.pastel-booking .summary-item { margin-block: 6px; padding-block: 4px; }
+.pastel-booking .summary-item.total-price { padding-block: 12px; }
+.pastel-booking .summary-deposit { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px; background: #f5ede4; border-radius: 5px; font-size: 12px; color: #746b64; }
+.pastel-booking .summary-deposit .deposit-price { font-size: 19px; white-space: nowrap; }
+.pastel-booking .summary-coupons { border-top: 1px solid #e7e0d9; margin-top: 16px; padding-top: 12px; }
+.pastel-booking .summary-coupons summary { cursor: pointer; color: #a7472a; font-size: 13px; }
+.pastel-booking .summary-coupons summary:focus-visible { outline: 2px solid #c65d3b; outline-offset: 3px; }
+.pastel-booking .summary-coupons section > div { max-height: none !important; overflow: visible !important; }
+.pastel-booking .checkout-card,
+.pastel-booking .booking-summary { border-radius: 16px; }
+.pastel-booking .checkout-steps,
+.pastel-booking .passenger-card,
+.pastel-booking .passenger-card:first-child,
+.pastel-booking .quantity-selector,
+.pastel-booking .passenger-excel-import,
+.pastel-booking .checkout-help { border-radius: 12px; }
+.pastel-booking .form-group input:not([type=checkbox]):not([type=radio]),
+.pastel-booking .form-group .passenger-document-select,
+.pastel-booking .pickup-service-fields .form-control,
+.pastel-booking .order-coupon input,
+.pastel-booking .input__quanlity { border-radius: 9px; }
+.pastel-booking .transport-choice-body,
+.pastel-booking .pickup-service-card,
+.pastel-booking .payment-plan-card,
+.pastel-booking .payment-option,
+.pastel-booking .bank-transfer-box,
+.pastel-booking .pickup-service-fields,
+.pastel-booking .booking-pickup-preview,
+.pastel-booking .pickup-service-notice { border-radius: 12px; }
+.pastel-booking .transport-choice-body { overflow: hidden; }
+.pastel-booking .booking-btn,
+.pastel-booking .order-coupon .booking-btn,
+.pastel-booking .btn-submit-booking,
+.pastel-booking .checkout-tour-image,
+.pastel-booking .deposit-notice,
+.pastel-booking .summary-deposit { border-radius: 10px; }
+.pastel-booking .booking-summary section[aria-label="Mã giảm giá gợi ý"] { border-radius: 10px !important; }

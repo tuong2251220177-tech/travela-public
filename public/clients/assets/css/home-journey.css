@@ -1,0 +1,84 @@
+.journey-home .shell { max-width: 1280px; }
+.journey-home .pastel-hero { min-height: 590px; padding: 76px 0 130px; text-align: left; }
+.journey-home .hero-layout { justify-content: flex-start; }
+.journey-home .hero-copy { max-width: 700px; }
+.journey-home .pastel-hero.pastel-hero-halong:before { background: linear-gradient(90deg, #082338dc, #08233865 65%, #08233825), linear-gradient(0deg, #08233899, transparent 50%); }
+.journey-home .pastel-hero h1 { font-size: clamp(44px, 5.4vw, 72px); letter-spacing: -1.7px; line-height: 1.12; }
+.journey-home .pastel-hero p { margin-left: 0; max-width: 530px; font-size: 16px; line-height: 1.85; }
+.journey-home .hero-buttons { justify-content: flex-start; margin-top: 28px; }
+.journey-home .pastel-kicker { padding-left: 0; background: transparent; letter-spacing: 1.6px; }
+.journey-home .hero-secondary { background: transparent; border: 1px solid #ffffff70; }
+.journey-home .search-dock { background: #fff; padding-top: 22px; }
+.journey-home .search-field { background: #f7f5f1; }
+.journey-home .home-quick-links { background: #fff; }
+.journey-home .search-field select:invalid { color: #52606b; }
+.journey-home .section { padding-top: 64px; padding-bottom: 64px; }
+.journey-home .section h2 { font-size: clamp(28px, 3vw, 38px); max-width: 650px; }
+.journey-home .section-heading { align-items: flex-end; gap: 24px; }
+.journey-home .section-heading p { font-size: 15px; line-height: 1.8; }
+.journey-home .eyebrow { font-size: 11px; letter-spacing: 1.7px; }
+.journey-home .region-tabs { flex-shrink: 0; }
+.journey-home .region-tabs button { min-height: 44px; }
+.journey-home .pastel-tour-grid { gap: 24px; }
+.journey-home .tour-image { height: auto; aspect-ratio: 3 / 2; }
+.journey-home .tour-card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 700; line-height: 1.5; min-height: 54px; }
+.journey-home .tour-badge { font-size: 11px; padding: 6px 10px; background: #fffffff2; color: #0e2942; }
+.journey-home .tour-bottom strong { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -.6px; }
+.journey-home .tour-bottom { padding-top: 18px; }
+.journey-home .tour-body { padding: 22px; }
+.journey-home .card-link { background: #0e2942; color: #fff; min-height: 44px; }
+.journey-home .card-link:hover { background: #234964; }
+.journey-home .section-more { margin-top: 30px; }
+.journey-home .pastel-link { font-size: 14px; }
+.journey-home .pastel-destinations { background: #f0ede7; }
+.journey-home .editorial-destinations { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 420px; gap: 22px; }
+.journey-home .editorial-destination { grid-column: auto; grid-row: auto; padding: 28px; background-repeat: no-repeat; }
+.journey-home .editorial-destination h3,
+.journey-home .editorial-destination:first-child h3 { font-size: 29px; line-height: 1.25; }
+.journey-home .editorial-destination p { font-size: 14px; line-height: 1.8; }
+.journey-home .destination-label { background: transparent; padding: 0; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }
+.journey-home .destination-number { position: absolute; top: 24px; left: 28px; font-family: 'Playfair Display', Georgia, serif; font-size: 32px; color: #ffffffc9; }
+.journey-home .destination-action { display: flex; align-items: center; justify-content: space-between; padding-top: 18px; margin-top: 18px; border-top: 1px solid #ffffff45; font-size: 13px; }
+.journey-home .destination-hoian { background-size: auto 125%; background-position: center bottom; }
+.journey-home .pastel-why .center-heading { text-align: center; max-width: 700px; margin: 0 auto 32px; }
+.journey-home .pastel-why .center-heading p { margin-left: auto; }
+.journey-home .why-card { background: transparent; border: 0; border-left: 1px solid #e1dcd3; border-radius: 0; padding: 8px 24px; }
+.journey-home .why-card:first-child { border-left: 0; }
+.journey-home .why-card > i { background: #efe9df; color: #9b402b; }
+.journey-home .why-card h3 { font-size: 17px; }
+.journey-home .why-card p { font-size: 14px; line-height: 1.8; }
+.journey-home .pastel-inspiration { background: #f0ede7; }
+.journey-home .pastel-inspiration .center-heading { text-align: center; max-width: 680px; margin-left: auto; margin-right: auto; }
+.journey-home .pastel-inspiration .center-heading p { margin-left: auto; }
+.journey-home .pastel-review { padding: 28px; border: 0; }
+.journey-home .pastel-review p { line-height: 1.85; }
+.journey-home .cta-section { padding-top: 48px; padding-bottom: 48px; }
+.journey-home .pastel-cta { box-shadow: none; }
+.journey-home .site-footer { padding-top: 44px; }
+@media (max-width: 1000px) {
+    .journey-home .section-heading { align-items: flex-start; flex-direction: column; }
+    .journey-home .editorial-destinations { grid-template-columns: 1fr; grid-template-rows: repeat(3, 310px); }
+    .journey-home .editorial-destination { padding: 28px; }
+    .journey-home .editorial-destination > div { max-width: 500px; }
+    .journey-home .destination-hoian { background-size: cover; background-position: center; }
+    .journey-home .why-card { padding: 16px 20px; }
+    .journey-home .why-card:nth-child(3) { border-left: 0; }
+}
+@media (max-width: 650px) {
+    .journey-home .pastel-hero { min-height: 530px; padding: 50px 0 100px; }
+    .journey-home .pastel-hero h1 { font-size: clamp(40px, 10vw, 54px); }
+    .journey-home .pastel-hero p { font-size: 15px; }
+    .journey-home .pastel-kicker { font-size: 9px; letter-spacing: .8px; }
+    .journey-home .hero-buttons { gap: 10px; flex-wrap: wrap; }
+    .journey-home .hero-buttons .button,
+    .journey-home .hero-secondary { font-size: 12px; min-height: 44px; }
+    .journey-home .section { padding-top: 44px; padding-bottom: 44px; }
+    .journey-home .tour-card h3 { min-height: 0; }
+    .journey-home .tour-body { padding: 20px; }
+    .journey-home .editorial-destinations { grid-template-rows: repeat(3, 340px); gap: 16px; }
+    .journey-home .editorial-destination { padding: 24px; }
+    .journey-home .why-grid { grid-template-columns: 1fr; gap: 20px; }
+    .journey-home .why-card { border-left: 0; border-bottom: 1px solid #e1dcd3; padding: 0 0 20px; }
+    .journey-home .why-card:last-child { border-bottom: 0; }
+    .journey-home .cta-section { padding-top: 36px; padding-bottom: 36px; }
+}

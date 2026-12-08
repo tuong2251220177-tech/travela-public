@@ -1,0 +1,1 @@
+@if($pages->hasPages())<nav class="departure-pages" aria-label="Phân trang"><span>@if($pages->previousPageUrl())<a href="{{ $pages->previousPageUrl() }}">← Trang trước</a>@endif</span><span>Trang {{ $pages->currentPage() }} / {{ $pages->lastPage() }}</span><span>@if($pages->nextPageUrl())<a href="{{ $pages->nextPageUrl() }}">Trang sau →</a>@endif</span></nav>@endif

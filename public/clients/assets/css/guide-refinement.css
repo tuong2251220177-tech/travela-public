@@ -1,0 +1,100 @@
+.guide-theme{font-size:15px;color:#29223d}
+.guide-theme .guide-topbar nav a{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.guide-theme .guide-topbar .staff-brand{display:inline-flex;align-items:center;gap:9px;font-size:26px}
+.guide-brand-mark{display:inline-block;width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:url('../images/brand/travela-logo.svg') 21.17% 50%/315.08% auto no-repeat}
+.guide-theme .staff-brand small{font-size:11px;letter-spacing:.04em}
+.guide-theme .guide-welcome{padding:24px 0;margin-bottom:24px}
+.guide-theme .guide-welcome h1{font-size:30px;line-height:1.4}
+.guide-theme .guide-welcome p,.guide-theme .text-muted{color:#62596f!important;font-size:14px}
+.guide-theme .staff-kicker{font-size:12px;color:#6346aa}
+.guide-theme .guide-stats .card-body{padding:22px}
+.guide-theme .guide-stats .h3{font-size:30px;color:#613de0;margin-top:8px}
+.guide-theme .guide-stat-scope{margin:0 0 16px;color:#62596f;font-size:14px}
+.guide-theme .guide-tour-table{font-size:14px;width:100%}
+.guide-theme .guide-tour-table th{font-size:13px;color:#514563;white-space:normal}
+.guide-theme .guide-tour-table td{padding:20px 12px;vertical-align:middle;color:#29223d}
+.guide-theme .guide-tour-table small{display:block;font-size:13px;color:#62596f;margin-top:5px}
+.guide-theme .guide-tour-table .badge{font-size:12px;white-space:normal;line-height:1.5}
+.guide-theme .guide-tour-table .btn{font-size:14px;min-height:44px;display:inline-flex;align-items:center;color:#fff;background:#613de0}
+.guide-theme .guide-empty{padding:48px 24px;text-align:center;max-width:560px;margin:auto}
+.guide-empty i{font-size:28px;color:#613de0;background:#f1eaff;padding:18px;border-radius:50%;margin-bottom:18px}
+.guide-theme .guide-empty h3{font-size:20px;line-height:1.4}
+.guide-theme .guide-empty p{font-size:15px;color:#62596f;margin:12px 0 0}
+/* Shared guide workspace: readable controls and clear content hierarchy. */
+.guide-theme{background:#f5f6fa!important;line-height:1.65}
+.guide-theme>.container,.guide-theme>main.container{max-width:1200px;padding-top:32px!important;padding-bottom:56px!important}
+.guide-theme .guide-topbar{background:#fff;border-bottom:1px solid #e5e7ef;box-shadow:0 3px 16px #20203d05}
+.guide-theme .guide-topbar>.container{max-width:1200px;min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.guide-theme .guide-topbar nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.guide-theme .guide-topbar nav a{border-radius:12px;padding:10px 16px;color:#58576d;font-weight:600}
+.guide-theme .guide-topbar nav a.active{background:#eee9ff;color:#5733cb}
+.guide-theme .guide-topbar nav a:hover{background:#f3f1fa;color:#5733cb}
+.guide-theme .guide-welcome{position:relative;padding:32px 36px;margin:0 0 28px;border:1px solid #e3dcf8;border-radius:24px;background:linear-gradient(115deg,#fff 20%,#eee8ff);overflow:hidden}
+.guide-theme .guide-welcome h1{font-size:32px;letter-spacing:-1px;margin:10px 0}
+.guide-theme .guide-welcome p{margin:0;max-width:650px}
+.guide-theme .staff-kicker{font-weight:700;letter-spacing:2px}
+.guide-theme .card{border:1px solid #e4e5ef!important;border-radius:18px;box-shadow:0 6px 24px #25244705!important;overflow:hidden;background:#fff}
+.guide-theme .card-header{padding:22px 26px;background:#fff!important;border-bottom:1px solid #ececf3}
+.guide-theme .card-header h5{font-size:18px;letter-spacing:-.3px}
+.guide-theme .card-body{padding:26px}
+.guide-theme .guide-stats .card{border-top:3px solid #aa96ec!important;height:100%}
+.guide-theme .guide-stats>div:nth-child(2) .card{border-top-color:#53b7a3!important}
+.guide-theme .guide-stats>div:nth-child(3) .card{border-top-color:#699bd8!important}
+.guide-theme .guide-stats>div:nth-child(4) .card{border-top-color:#d5ad69!important}
+.guide-theme .guide-stats .h3{font-size:36px;font-weight:800;line-height:1.2;margin:12px 0 0}
+.guide-theme label{display:block;font-size:13px;font-weight:600;color:#47425c;margin-bottom:8px}
+.guide-theme .form-group{margin-bottom:22px}
+.guide-theme .form-control{min-height:46px;height:auto;padding:11px 13px;border:1px solid #dcdde9;border-radius:10px;background:#fcfcff;color:#28243a;font-size:15px;box-shadow:none}
+.guide-theme .form-control:focus{background:#fff;border-color:#8e73e3;box-shadow:0 0 0 3px #7652da16}
+.guide-theme .form-control[readonly]{background:#f0f1f6;color:#6b687c}
+.guide-theme textarea.form-control{min-height:108px;resize:vertical}
+.guide-theme .btn{min-height:42px;border-radius:10px;padding:10px 18px;font-size:14px;font-weight:600;line-height:1.4;transition:background .15s,box-shadow .15s}
+.guide-theme .btn-primary{background:#6542d7;border-color:#6542d7;color:#fff;box-shadow:0 3px 8px #6542d71a}
+.guide-theme .btn-primary:hover{background:#5130bd;border-color:#5130bd}
+.guide-theme .btn-secondary,.guide-theme .btn-light{background:#f2effb;border:1px solid #e2dbf4;color:#5938ba}
+.guide-theme .table{font-size:14px;color:#302b43}
+.guide-theme .table thead th{background:#f5f5fa;border-bottom:1px solid #e3e4ee;color:#615a75;font-size:12px;font-weight:700;padding:14px 12px;vertical-align:middle}
+.guide-theme .table td{vertical-align:middle;padding:16px 12px;border-color:#ebebf3;overflow-wrap:anywhere}
+.guide-theme .table tbody tr:nth-child(even){background:#fcfcff}
+.guide-theme .table tbody tr:hover{background:#f8f6ff}
+.guide-theme .table-responsive{border:1px solid #e5e5ef;border-radius:12px}
+.guide-theme .table-responsive>.table{min-width:780px}
+.guide-theme .badge{padding:6px 10px;border-radius:8px;font-size:12px;line-height:1.4;white-space:normal}
+.guide-theme .badge-info{background:#e4f3f5;color:#176472}
+.guide-theme .badge-success{background:#e5f4ed;color:#247252}
+.guide-theme .badge-warning{background:#fff2dc;color:#82530a}
+.guide-theme .badge-danger{background:#ffe9ed;color:#a62d43}
+.guide-theme .guide-page-heading{gap:20px;padding:8px 0 16px}
+.guide-theme .guide-page-heading h3{font-size:27px;line-height:1.4;letter-spacing:-.6px}
+.guide-theme .guide-profile-card{max-width:850px!important}
+.guide-theme .guide-profile-card hr{margin:30px 0;border-color:#e9e6f0}
+.guide-theme .guide-profile-card h5{margin-bottom:18px}
+.guide-theme .guide-profile-card .card-header h5{margin-bottom:0}
+.guide-theme .alert{border-radius:12px;font-size:14px;padding:14px 18px}
+.guide-theme a:focus-visible,.guide-theme button:focus-visible{outline:3px solid #a08adf;outline-offset:3px}
+@media(max-width:767px){
+ .guide-theme .guide-topbar>.container{flex-direction:column;align-items:flex-start;gap:10px;padding-top:16px;padding-bottom:12px}
+ .guide-theme .guide-topbar nav{width:100%;justify-content:space-between}
+ .guide-theme .guide-welcome{padding:24px;border-radius:18px}
+ .guide-theme .guide-welcome h1{font-size:25px;letter-spacing:-.5px}
+ .guide-theme .card-body,.guide-theme .card-header{padding:20px}
+ .guide-theme .guide-stats>div{width:50%;padding-left:7px;padding-right:7px}
+ .guide-theme .guide-stats .card-body{padding:18px}
+ .guide-theme .guide-stats .text-muted{font-size:12px!important}
+ .guide-theme .form-control{font-size:16px}
+ .guide-theme .guide-page-heading{flex-wrap:wrap}
+ .guide-theme .guide-page-heading h3{font-size:22px}
+ .guide-theme form.row>div{margin-bottom:12px}
+}
+@media(max-width:767px){
+ .guide-theme .guide-welcome h1{font-size:25px}
+ .guide-theme .guide-tour-table,.guide-tour-table tbody,.guide-tour-table tr,.guide-tour-table td{display:block;min-width:0;width:100%}
+ .guide-tour-table thead{display:none}
+ .guide-theme .guide-tour-table tr{padding:18px;border-bottom:1px solid #e9e1f3}
+ .guide-theme .guide-tour-table td{border:0;padding:7px 0}
+ .guide-tour-table td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:600;color:#62596f;margin-bottom:3px}
+ .guide-tour-table .guide-row-number{display:none}
+ .guide-tour-table .btn{justify-content:center;width:100%;margin-top:6px}
+ .guide-theme .guide-topbar nav a{font-size:14px;padding:8px 12px}
+ .guide-theme .guide-stats>div{margin-bottom:12px}
+}

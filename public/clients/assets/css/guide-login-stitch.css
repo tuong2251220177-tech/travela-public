@@ -1,0 +1,15 @@
+.guide-login-page .auth-scene img { object-position: center 65%; }
+.guide-login-page .auth-scene::after { background: linear-gradient(180deg, #241b1730 20%, #241b17e6 100%); }
+.guide-login-eyebrow { display: block; color: #a7472a; font-size: 11px; letter-spacing: 1.2px; font-weight: 600; margin-bottom: 14px; }
+.guide-login-page h1 { font-size: 30px; }
+.guide-login-page .auth-intro { line-height: 1.8; }
+#guide-login-form > input { margin-bottom: 20px; }
+#guide-login-form .password-field { margin-bottom: 24px; }
+#guide-login-status:empty { margin: 0; }
+#guide-login-status { font-size: 13px; color: #625a52; }
+.guide-login-help { padding: 18px; border-radius: 10px; background: #f3eee8; margin-top: 24px; }
+.guide-login-help h2 { font: 600 15px 'Plus Jakarta Sans', sans-serif; margin: 0 0 8px; }
+.guide-login-help p { font-size: 13px; line-height: 1.8; color: #625a52; margin: 0; }
+.guide-login-help a[href^='tel:'] { white-space: nowrap; }
+.guide-login-error { padding: 14px 18px; border-left: 3px solid #b42318; background: #fff0ed; color: #9d281c; border-radius: 9px; margin-bottom: 20px; font-size: 13px; }
+.guide-login-error ul { margin: 8px 0 0; padding-left: 18px; }

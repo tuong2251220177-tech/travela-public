@@ -1,0 +1,101 @@
+.guide-dashboard{margin:0;background:#faf8f5;color:#292722;font:14px/1.75 'Plus Jakarta Sans',sans-serif}
+.guide-dashboard *{box-sizing:border-box}
+.guide-dashboard a{color:#a7472a;text-decoration:none}
+.guide-dashboard a:hover{text-decoration:underline}
+.guide-dashboard :focus-visible{outline:3px solid #a7472a;outline-offset:4px}
+.dashboard-header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #eaded3;padding:20px max(24px,calc((100% - 1140px)/2));display:flex;align-items:center;justify-content:space-between;gap:28px}
+.dashboard-brand{font:700 28px 'Playfair Display',serif;white-space:nowrap}
+.dashboard-brand span{display:block;font:10px 'Plus Jakarta Sans',sans-serif;letter-spacing:1px;color:#786f65;margin-top:6px}
+.dashboard-header nav{display:flex;gap:12px;flex-wrap:wrap}
+.dashboard-header nav a{padding:10px 14px;color:#605c56;font-size:13px}
+.dashboard-header nav [aria-current]{background:#f4eae2;border-radius:8px;color:#a7472a}
+.guide-dashboard h1,.guide-dashboard h2,.guide-dashboard h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.35}
+.guide-dashboard h1{font-size:34px;margin:10px 0}
+.guide-dashboard h2{font-size:24px}
+.guide-welcome{padding:20px 0 24px}
+.guide-welcome p,.guide-stat-scope{color:#766f66}
+.staff-kicker{font-size:10px;font-weight:700;letter-spacing:1.5px;color:#a7472a}
+.guide-stat-scope{font-size:12px}
+.guide-dashboard .card{border:1px solid #eaded3!important;border-radius:14px;box-shadow:none!important;overflow:hidden;background:#fff}
+.guide-dashboard .card-body{padding:24px}
+.guide-stats .card-body{padding:22px}
+.guide-stats .text-muted{font-size:12px;min-height:42px;color:#766f66!important}
+.guide-stats .h3{font-size:32px;color:#a7472a;font-weight:600;margin-top:6px}
+.priority-trip{display:grid;grid-template-columns:230px 1fr;border:1px solid #eaded3;border-radius:14px;overflow:hidden;background:white;margin:8px 0 30px}
+.priority-art{background:linear-gradient(145deg,#e9d8c5,#f5ede3);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:25px;color:#a7472a;padding:30px}
+.priority-art i{font-size:64px}
+.priority-art span{font-size:9px;letter-spacing:1.5px;text-align:center}
+.priority-content{padding:28px}
+.priority-content h2{margin:10px 0}
+.priority-content p{color:#766f66}
+.trip-facts{display:grid;grid-template-columns:1fr 1fr 2fr;gap:20px;border-top:1px solid #eee4da;padding-top:18px;margin-bottom:18px}
+.trip-facts dt{font-size:11px;color:#766f66;font-weight:400}
+.trip-facts dd{margin:4px 0 0;font-size:13px;font-weight:600;overflow-wrap:anywhere}
+.guide-dashboard .card-header{background:#fff;border-bottom:1px solid #eee4da;padding:24px}
+.guide-dashboard label{font-size:12px;font-weight:600}
+.guide-dashboard .form-control{background:#fcfaf8;border:1px solid #dfcdbc;border-radius:7px;font-size:13px;color:#292722;min-height:42px}
+.guide-dashboard .form-control:focus{border-color:#a7472a;box-shadow:0 0 0 3px #a7472a18}
+.guide-dashboard .btn-primary{background:#a7472a;border:1px solid #a7472a;color:#fff;border-radius:7px;padding:11px 16px;font-size:12px;font-weight:700}
+.guide-dashboard .btn-primary:hover{background:#88371f;text-decoration:none}
+.guide-tour-table{font-size:15px;color:#413c36;min-width:720px}
+.guide-tour-table th{background:#f4eee7!important;color:#766f66;border:0!important;font-weight:500;padding:14px 10px}
+.guide-tour-table td{padding:20px 10px;vertical-align:middle;border-color:#eee4da}
+.guide-tour-table small{display:block;margin-top:6px;color:#625b53;font-size:13px}
+.guide-tour-table .btn{white-space:nowrap}
+.guide-dashboard .badge{padding:7px 10px;white-space:normal;line-height:1.5;border-radius:6px}
+.guide-dashboard .badge-info{background:#f3e8dd;color:#8b4b28}
+.guide-dashboard .badge-warning{background:#fcf0d5;color:#815e16}
+.guide-dashboard .badge-success{background:#e8f1e8;color:#3d6947}
+.guide-dashboard .badge-danger{background:#f9e5e1;color:#a2392d}
+.guide-empty{text-align:center;padding:40px 20px;color:#766f66}
+.guide-empty i{font-size:35px;color:#a7472a;margin-bottom:20px}
+.guide-empty h3{font-size:23px;color:#292722}
+.dashboard-notes{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;background:#f2e9df;border:1px solid #eaded3;border-radius:14px;padding:28px;margin-top:28px}
+.dashboard-notes h2{font-size:22px;margin:8px 0 14px}
+.dashboard-notes p{font-size:13px;color:#766f66;margin:0 0 12px}
+.dashboard-footer{text-align:center;color:#81796f;font-size:11px;padding:30px 0 6px}
+#assignments,#guide-actions,#trip-status,#passengers,#trip-incidents{scroll-margin-top:120px}
+.priority-art.has-photo{padding:0;overflow:hidden}
+.priority-art img{width:100%;height:100%;min-height:280px;object-fit:cover}
+.guide-dashboard{font-size:15px}
+.guide-dashboard .guide-stat-scope,.guide-dashboard .guide-stats .text-muted,.guide-dashboard label,.guide-dashboard .form-control,.guide-dashboard .guide-action ul,.guide-dashboard .dashboard-notes p{font-size:14px}
+.guide-dashboard .btn-primary{font-size:13px}
+.guide-tour-table th:first-child{width:36%}
+.guide-tour-table th:nth-child(2){width:21%}
+.guide-tour-table .small{font-size:12px}
+.guide-dashboard .badge{font-size:12px}
+@media(max-width:991px){#assignments,#guide-actions,#trip-status,#passengers,#trip-incidents{scroll-margin-top:185px}}
+.action-panel{margin-bottom:28px}
+.action-panel h2 small{font:12px 'Plus Jakarta Sans',sans-serif;color:#a7472a;white-space:nowrap}
+.action-panel .text-muted{font-size:12px}
+.guide-action{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid #eaded3}
+.guide-action:first-child{padding-top:0}
+.guide-action:last-child{border-bottom:0;padding-bottom:0}
+.guide-action h3{font-size:18px;margin-bottom:8px}
+.guide-action ul{padding-left:20px;color:#766f66;font-size:13px;margin:0}
+.guide-action .btn{flex-shrink:0}
+.guide-shortcuts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.guide-shortcuts a{padding:10px 16px;border:1px solid #dfcdbc;border-radius:8px;background:#f4eee7;font-size:13px}
+.guide-dashboard .card-header h5{font:600 22px 'Playfair Display',serif;color:#292722}
+.guide-dashboard .card-header.bg-primary{background:#f4eee7!important}
+.guide-dashboard .btn-secondary,.guide-dashboard .btn-light{background:#f4eee7;border-color:#dfcdbc;color:#854329}
+.guide-detail-layout .table-responsive{overflow-x:auto}
+.guide-detail-layout .table{font-size:13px}
+.guide-detail-layout .table th{background:#f4eee7;white-space:nowrap}
+.guide-page-heading{gap:20px}
+.guide-page-heading h3{font-size:28px}
+#trip-itinerary{scroll-margin-top:120px}
+.guide-itinerary-stage{border:1px solid #eaded3;border-radius:8px;margin-bottom:12px;overflow:hidden}
+.guide-itinerary-stage summary{padding:16px;background:#f4eee7;cursor:pointer;font-weight:600}
+.guide-itinerary-text{white-space:pre-line;padding:20px;overflow-wrap:anywhere;line-height:1.9}
+@media(max-width:991px){#trip-itinerary{scroll-margin-top:185px}}
+@media(max-width:600px){.guide-detail-layout .btn{min-height:44px;padding:12px 16px}.guide-shortcuts a{min-height:44px}}
+.guide-assignment-notices{max-width:1110px;margin:20px auto 0;padding:16px 24px;background:#fff;border:1px solid #eaded3;border-radius:12px}
+.guide-assignment-notices summary{cursor:pointer;color:#a7472a;font-weight:600}
+.guide-dashboard textarea.form-control{min-height:90px}
+.guide-dashboard .btn-success{background:#3d6947;border-color:#3d6947}
+.guide-dashboard .table td{vertical-align:top}
+.guide-dashboard .table td .form-control{min-width:180px}
+@media(max-width:600px){.guide-action,.guide-page-heading{flex-direction:column;align-items:flex-start!important}.guide-page-heading h3{font-size:24px}.guide-action .btn{align-self:flex-start}}
+@media(max-width:991px){.dashboard-header{flex-wrap:wrap;padding:18px 24px;gap:16px}.dashboard-header nav{order:3;width:100%}.priority-trip{grid-template-columns:170px 1fr}.trip-facts{grid-template-columns:1fr 1fr}.trip-facts>div:last-child{grid-column:1/-1}.guide-stats>div{margin-bottom:15px}.guide-dashboard .container{max-width:95%}}
+@media(max-width:600px){.guide-dashboard h1{font-size:28px}.guide-stats>div{width:50%}.guide-stats .card-body{padding:16px}.priority-trip{grid-template-columns:1fr}.priority-art{padding:20px;flex-direction:row}.priority-art i{font-size:32px}.priority-content,.guide-dashboard .card-body{padding:20px}.dashboard-notes{grid-template-columns:1fr;gap:18px;padding:22px}.dashboard-header nav{gap:0}.dashboard-header nav a{padding:8px 10px}.guide-dashboard .form-control{font-size:16px}.guide-welcome{padding-top:10px}}

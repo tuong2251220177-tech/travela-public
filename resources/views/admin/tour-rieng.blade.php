@@ -1,0 +1,36 @@
+@include('admin.blocks.dau-trang')
+<link rel="stylesheet" href="{{ asset('admin/assets/css/assignment-stitch.css?v=20261110') }}">
+<link rel="stylesheet" href="{{ asset('admin/assets/css/guide-directory-stitch.css?v=20261110-close') }}">
+<link rel="stylesheet" href="{{ asset('admin/assets/css/private-tour-stitch.css?v=20261113-font') }}">
+<div class="container body"><div class="main_container">
+@include('admin.blocks.thanh-ben')
+<main class="right_col private-admin" role="main">
+<header class="private-heading"><small>QUẢN TRỊ / YÊU CẦU TOUR RIÊNG</small><h1>Yêu cầu tour riêng</h1><p>Tiếp nhận nhu cầu và theo dõi tư vấn hành trình riêng cho khách hàng.</p></header>
+@if($errors->any())<div class="alert alert-danger" role="alert">{{ $errors->first() }}</div>@endif
+<section class="private-filter-card">
+<nav class="private-tabs" aria-label="Trạng thái yêu cầu">@foreach(['all'=>'Tất cả'] + \App\Services\TourRieng::LABELS as $key=>$label)<a href="{{ route('admin.private-tours.index', array_merge($filters, ['status'=>$key])) }}" class="{{ $status === $key ? 'is-active' : '' }}" @if($status === $key) aria-current="page" @endif>{{ $label }} <span>{{ $key === 'all' ? $counts->sum() : $counts->get($key,0) }}</span></a>@endforeach</nav>
+<form method="get" action="{{ route('admin.private-tours.index') }}" class="private-admin-filters">
+<label>Tìm kiếm<input name="q" maxlength="100" value="{{ $filters['q'] ?? '' }}" placeholder="Mã yêu cầu, tên khách, email hoặc SĐT"></label>
+<label>Trạng thái<select name="status"><option value="all">Tất cả trạng thái</option>@foreach(\App\Services\TourRieng::LABELS as $key=>$label)<option value="{{ $key }}" @selected($status === $key)>{{ $label }}</option>@endforeach</select></label>
+<label>Từ ngày gửi<input type="date" name="from" value="{{ $filters['from'] ?? '' }}"></label><label>Đến ngày gửi<input type="date" name="to" value="{{ $filters['to'] ?? '' }}"></label>
+<div class="private-filter-actions"><button class="btn btn-primary">Lọc kết quả</button><a href="{{ route('admin.private-tours.index') }}">Xóa bộ lọc</a></div>
+</form><small>Số đếm theo tìm kiếm và ngày gửi, trước khi lọc trạng thái.</small></section>
+<section class="private-table-card"><div class="table-responsive"><table class="table private-admin-table"><thead><tr><th>Mã yêu cầu / ngày gửi</th><th>Khách hàng / liên hệ</th><th>Nhu cầu hành trình</th><th>Ngày dự kiến</th><th>Số khách</th><th>Trạng thái</th><th>Thao tác</th></tr></thead><tbody>
+@forelse($items as $item)<tr><td data-label="Yêu cầu"><strong>#{{ $item->id }}</strong><small>{{ \Carbon\Carbon::parse($item->created_at)->format('d/m/Y H:i') }}</small></td><td data-label="Khách hàng"><b>{{ $item->fullName }}</b><small>{{ $item->phoneNumber ?: 'Chưa cung cấp SĐT' }}</small><small>{{ $item->email ?: 'Chưa cung cấp email' }}</small></td><td data-label="Hành trình"><b>{{ $item->tourTitle }}</b><small class="private-preview">{{ $item->notes ?: 'Chưa có yêu cầu bổ sung' }}</small></td><td data-label="Ngày dự kiến">{{ \Carbon\Carbon::parse($item->requestedDate)->format('d/m/Y') }}</td><td data-label="Số khách">{{ $item->numAdults }} người lớn<small>{{ $item->numChildren }} trẻ em</small></td><td data-label="Trạng thái"><span class="private-state is-{{ $item->status }}">{{ \App\Services\TourRieng::LABELS[$item->status] ?? $item->status }}</span></td><td data-label="Thao tác"><button type="button" class="btn btn-default" data-open-guide="private-request-{{ $item->id }}">Xem chi tiết</button></td></tr>
+@empty<tr><td colspan="7" class="private-empty">{{ !empty($filters) || $status !== 'all' ? 'Không có yêu cầu phù hợp với bộ lọc.' : 'Chưa có yêu cầu tour riêng. Yêu cầu của khách sẽ xuất hiện tại đây.' }}</td></tr>@endforelse
+</tbody></table></div><div class="private-pagination"><span>Đang xem {{ $items->firstItem() ?? 0 }}–{{ $items->lastItem() ?? 0 }} trong tổng số {{ $items->total() }} yêu cầu</span>{{ $items->links('pagination::bootstrap-4') }}</div></section>
+<p class="private-help">Dữ liệu từ yêu cầu của khách. Báo giá không đồng nghĩa đã nhận tiền hoặc xác nhận chuyến đi.</p>
+@foreach($items as $item)
+<dialog class="guide-editor-drawer private-request-drawer" id="private-request-{{ $item->id }}" aria-labelledby="private-title-{{ $item->id }}">
+<header class="guide-drawer-heading"><div><span>YÊU CẦU #{{ $item->id }}</span><h2 id="private-title-{{ $item->id }}">Chi tiết yêu cầu tour riêng</h2></div><button type="button" data-close-guide aria-label="Đóng chi tiết">×</button></header>
+<div class="guide-drawer-content"><span class="private-state is-{{ $item->status }}">{{ \App\Services\TourRieng::LABELS[$item->status] ?? $item->status }}</span>
+<section class="private-detail-card"><h3>Thông tin khách hàng</h3><h4>{{ $item->fullName }}</h4><dl><div><dt>Số điện thoại</dt><dd>{{ $item->phoneNumber ?: 'Chưa cung cấp' }}</dd></div><div><dt>Email</dt><dd>{{ $item->email ?: 'Chưa cung cấp' }}</dd></div><div><dt>Địa chỉ liên hệ</dt><dd>{{ $item->address ?: 'Chưa cung cấp' }}</dd></div><div><dt>Thời điểm gửi</dt><dd>{{ \Carbon\Carbon::parse($item->created_at)->format('d/m/Y H:i') }}</dd></div></dl></section>
+<section class="private-detail-card"><h3>Nhu cầu chuyến đi</h3><h4>{{ $item->tourTitle }}</h4><dl><div><dt>Ngày mong muốn</dt><dd>{{ \Carbon\Carbon::parse($item->requestedDate)->format('d/m/Y') }}</dd></div><div><dt>Nhóm khách</dt><dd>{{ $item->numAdults }} người lớn · {{ $item->numChildren }} trẻ em</dd></div></dl><p>Đoàn riêng, không ghép khách khác.</p></section>
+<section class="private-detail-card"><h3>Nguyện vọng của đoàn</h3><p class="private-message">{{ $item->notes ?: 'Khách chưa gửi yêu cầu bổ sung.' }}</p></section>
+@if($item->quoteTotal)<section class="private-detail-card"><h3>Báo giá đã lập</h3><strong class="private-amount">{{ number_format($item->quoteTotal,0,',','.') }} đ / cả nhóm</strong><p>{{ \Carbon\Carbon::parse($item->startDate)->format('d/m/Y H:i') }} → {{ \Carbon\Carbon::parse($item->endDate)->format('d/m/Y H:i') }}</p><p>Hạn chấp nhận: {{ \Carbon\Carbon::parse($item->expiresAt)->format('d/m/Y H:i') }}</p>@if($item->status === 'quoted' && \Carbon\Carbon::parse($item->expiresAt)->isPast())<p class="private-expired">Báo giá đã hết hạn — cần báo giá lại.</p>@endif</section>@endif
+@if($item->quoteNotes)<section class="private-detail-card"><h3>{{ $item->status === 'declined' ? 'Phản hồi từ Travela' : 'Dịch vụ và điều kiện' }}</h3><p class="private-message">{{ $item->quoteNotes }}</p></section>@endif
+</div><footer class="guide-drawer-save"><button type="button" class="btn btn-default" data-close-guide>Đóng</button><a class="btn {{ $item->status === 'accepted' && $item->bookingId ? 'btn-default' : 'btn-primary' }}" href="{{ route('admin.private-tours.show', $item->id) }}">{{ in_array($item->status,['pending','quoted']) ? 'Mở trang báo giá ↗' : 'Xem hồ sơ đầy đủ ↗' }}</a>@if($item->status === 'accepted' && $item->bookingId)<a class="btn btn-primary" href="{{ route('admin.booking-detail', ['id'=>$item->bookingId]) }}">Xem đơn đặt tour #{{ $item->bookingId }} ↗</a>@endif</footer></dialog>
+@endforeach
+</main></div></div>
+@include('admin.blocks.chan-trang')
+<script src="{{ asset('admin/assets/js/guide-directory-stitch.js?v=20261110') }}"></script>

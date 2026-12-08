@@ -1,0 +1,64 @@
+.cinema-home #main { background: #fff; }
+.cinema-home .home-introduction {
+    margin-top: 32px;
+    padding: 56px 24px 44px;
+    background: #fff;
+    color: #505050;
+    font-family: 'Open Sans', Arial, sans-serif;
+    text-align: center;
+}
+.cinema-home .home-introduction-inner { max-width: 960px; margin-inline: auto; }
+.cinema-home .home-introduction-inner::before { content: ''; display: block; width: 40px; height: 2px; margin: 0 auto 24px; background: #a7472a; }
+.cinema-home .home-introduction h2 {
+    margin: 0 0 24px;
+    font-family: inherit;
+    font-size: clamp(21px, 1.9vw, 26px);
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: .035em;
+    text-transform: uppercase;
+    text-wrap: balance;
+    color: #292623;
+}
+.cinema-home .home-introduction p {
+    max-width: 820px;
+    margin: 0 auto 20px;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0;
+    text-wrap: balance;
+}
+.cinema-home .home-introduction em { font-style: italic; font-weight: 400; color: inherit; }
+.cinema-home .home-introduction .home-introduction-lead { color: #343434; font-size: 18px; }
+.cinema-home .home-introduction .home-introduction-closing { margin-top: 26px; margin-bottom: 18px; font-size: 16px; font-weight: 600; color: #35302c; }
+.cinema-home .home-introduction-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 48px;
+    margin-top: 0;
+    padding: 13px 26px;
+    border: 1px solid #171717;
+    border-radius: 2px;
+    background: #171717;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: .035em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.cinema-home .home-introduction-contact:hover { background: #a7472a; border-color: #a7472a; color: #fff; }
+.cinema-home .home-introduction-contact:focus-visible { outline: 2px solid #a7472a; outline-offset: 5px; }
+.cinema-home .home-introduction + #journeys { padding-top: 40px; }
+@media (max-width: 650px) {
+    .cinema-home .home-introduction { margin-top: 24px; padding: 44px 22px 28px; }
+    .cinema-home .home-introduction h2 { font-size: 21px; letter-spacing: .02em; margin-bottom: 22px; }
+    .cinema-home .home-introduction p { font-size: 16px; line-height: 1.8; letter-spacing: 0; }
+    .cinema-home .home-introduction .home-introduction-lead { font-size: 17px; }
+    .cinema-home .home-introduction + #journeys { padding-top: 28px; }
+}

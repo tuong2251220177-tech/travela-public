@@ -1,0 +1,7 @@
+.passenger-suggestions{display:block;position:relative;margin-top:6px}
+.passenger-suggestions-menu{position:absolute;z-index:50;top:calc(100% + 6px);left:0;right:0;max-height:240px;overflow-y:auto;background:#fff;border:1px solid #ded3fb;border-radius:12px;padding:6px;box-shadow:0 10px 28px #35235b24;color:#302444;font-weight:400}
+.passenger-suggestions-menu[hidden]{display:none}
+.passenger-suggestions-menu [role=option]{display:block;padding:10px 12px;border-radius:8px;cursor:pointer}
+.passenger-suggestions-menu [role=option]:hover,.passenger-suggestions-menu [aria-selected=true]{background:#efe8ff;color:#6439d8}
+.passenger-suggestions-empty{display:block;padding:12px;color:#71677f;font-size:13px}
+@media(max-width:600px){.passenger-suggestions input{font-size:16px!important}}

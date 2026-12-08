@@ -1,0 +1,21 @@
+body.stitch-home,
+body.editorial-catalog { --primary: #c65d3b; --ink: #191919; --page: #faf8f5; --line: #e7e5e1; }
+.stitch-home .section .eyebrow,
+.editorial-catalog .eyebrow { color: #a7472a; }
+.stitch-home .why-card > i { color: #c65d3b; background: #fbede6; }
+.stitch-home .pastel-cta { background: radial-gradient(ellipse at 100% 0, #623727, transparent 60%), #191919; }
+body.stitch-home .brand .travela-brand-mark,
+body.editorial-catalog .brand .travela-brand-mark { filter: grayscale(1) sepia(1) saturate(3) hue-rotate(335deg); }
+.stitch-home a:focus-visible,
+.stitch-home button:focus-visible,
+.editorial-catalog a:focus-visible,
+.editorial-catalog button:focus-visible,
+.editorial-catalog input:focus-visible,
+.editorial-catalog select:focus-visible { outline: 3px solid #c65d3b; outline-offset: 3px; }
+.editorial-catalog .radio-filter input { accent-color: #c65d3b; }
+.editorial-catalog .ui-slider-range { background: #c65d3b; }
+.editorial-catalog .ui-slider-handle { border-color: #c65d3b; }
+.editorial-catalog .catalog-reset,
+.editorial-catalog .tour-meta i,
+.editorial-catalog .tour-bottom strong { color: #a7472a; }
+.editorial-catalog .site-footer { background: #191919; }

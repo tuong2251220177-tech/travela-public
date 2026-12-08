@@ -1,0 +1,90 @@
+.assignment-stitch-page{--staff-primary:#a7472a;--staff-ink:#292722;--staff-muted:#766f66;--staff-border:#eaded3;background:#faf8f5!important;color:#292722}
+.assignment-stitch-page .container.body,.assignment-stitch-page .right_col{background:#faf8f5}
+.assignment-stitch-page .left_col,.assignment-stitch-page .nav_title,.assignment-stitch-page .sidebar-footer{background:#f1ebe5}
+.assignment-stitch-page .site_title,.assignment-stitch-page .profile_info h2{color:#a7472a!important}
+.assignment-stitch-page .nav.side-menu>li>a{color:#51483f!important}
+.assignment-stitch-page .nav.side-menu>li.active>a,.assignment-stitch-page .nav.side-menu>li.current-page>a{background:#a7472a;color:#fff!important}
+.assignment-stitch-page .nav.child_menu>li>a{color:#65584b}
+.assignment-stitch-page .menu_section>h3,.assignment-stitch-page .profile_info span{color:#766f66}
+.assignment-stitch-page .nav.side-menu>li>a i{color:inherit}
+.assignment-stitch-page .nav_menu{border-color:#eaded3}
+.assignment-stitch-page h1,.assignment-stitch-page .x_title h2,.assignment-stitch-page .assignment-directory>h2{font-family:'Playfair Display',serif;color:#6b351f}
+.assignment-stitch-page .workspace-heading h1{font-size:30px}
+.assignment-stitch-page .workspace-heading p{font-size:13px;color:#766f66}
+.assignment-stitch-page .x_panel{border-color:#eaded3;border-radius:12px;box-shadow:none;padding:22px}
+.assignment-stitch-page .assignment-workspace{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(360px,1fr);gap:24px;margin:0}
+.assignment-workspace>.assignment-directory-column,.assignment-workspace>.assignment-editor-column{padding:0;width:auto;max-width:100%;min-width:0}
+.assignment-workspace>.assignment-records-column{grid-column:1/-1;padding:0}
+.assignment-stitch-page .assignment-comparison{grid-template-columns:1fr;gap:16px}
+.assignment-stitch-page .assignment-step{border-color:#eaded3;border-radius:10px}
+.assignment-stitch-page .assignment-step>header{background:#f5eee7}
+.assignment-stitch-page .assignment-step h3{color:#513c2c;font-size:16px}
+.assignment-stitch-page .assignment-step-number{background:#a7472a;color:#fff}
+.assignment-stitch-page .form-control,.assignment-stitch-page .assignment-picker-trigger{border-color:#dfcdbc;background:#fcfaf8;color:#40382f;font-size:14px}
+.assignment-stitch-page .form-control:focus{border-color:#a7472a;box-shadow:0 0 0 3px #a7472a18}
+.assignment-stitch-page .assignment-picker-trigger:after{color:#a7472a}
+.assignment-stitch-page .assignment-picker-panel{border-color:#dfcdbc}
+.assignment-stitch-page .btn-primary{background:#a7472a;border-color:#a7472a;color:white}
+.assignment-stitch-page .btn-primary:hover{background:#88371f}
+.assignment-stitch-page .btn-default{background:#f4eee7;border-color:#dfcdbc;color:#854329}
+.assignment-stitch-page a{color:#a7472a}
+.assignment-stitch-page label{font-size:13px;color:#544a40}
+.assignment-stitch-page .guide-section-description,.assignment-stitch-page small{font-size:12px;color:#766f66}
+.assignment-stitch-page .guide-overview>div{border-color:#eaded3;background:#fff}
+.assignment-stitch-page .guide-stat-icon{color:#a7472a;background:#f4eee7}
+.assignment-stitch-page .guide-overview strong{color:#a7472a}
+.assignment-filters{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.assignment-filter-actions{grid-column:1/-1;display:flex;align-items:center;gap:16px}
+.assignment-result-count{font-size:12px;color:#766f66}
+.assignment-group{padding:20px 0;border-top:1px solid #eaded3;display:flex;justify-content:space-between;gap:18px}
+.assignment-group h3{font-size:16px;color:#302820;line-height:1.6;margin:0 0 7px}
+.assignment-group p{font-size:13px;color:#766f66;margin:5px 0}
+.assignment-group-action{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:125px;font-size:13px}
+.assignment-group-action .btn{margin:0}
+.assignment-pagination{display:flex;justify-content:space-between;gap:12px;padding-top:20px;border-top:1px solid #eaded3;font-size:13px}
+.assignment-stitch-page .table thead th{background:#f4eee7!important;color:#66594d;border-color:#eaded3;font-size:12px}
+.assignment-stitch-page .table td{font-size:13px;border-color:#eaded3}
+.assignment-stitch-page .table-striped tbody tr:nth-of-type(odd){background:#fcfaf7}
+.assignment-stitch-page :focus-visible{outline:3px solid #a7472a;outline-offset:3px}
+#assignment-form{scroll-margin-top:24px}
+.assignment-workspace>.assignment-history-column{grid-column:1/-1;min-width:0;order:4}
+.assignment-history>summary{cursor:pointer;font-size:16px;font-weight:600;color:#854329}
+.assignment-history>p{padding:16px 0;margin:0;border-bottom:1px solid #eaded3;font-size:14px;overflow-wrap:anywhere}
+.assignment-stitch-page .assignment-picker-trigger[aria-expanded=true]{border-color:#a7472a;box-shadow:0 0 0 3px #a7472a18}
+.assignment-stitch-page .assignment-picker-option{border-color:#eaded3;color:#40382f}
+.assignment-stitch-page .assignment-picker-option:hover:not(:disabled){background:#faf4ed;border-color:#cbaa91}
+.assignment-stitch-page .assignment-picker-option[aria-pressed=true]{background:#f4e8dc;border-color:#bd8263;box-shadow:inset 3px 0 #a7472a}
+.assignment-stitch-page .assignment-picker-option span,.assignment-stitch-page .assignment-picker-count{color:#655b50;font-size:13px}
+.assignment-stitch-page .assignment-picker button:focus-visible{outline:2px solid #a7472a;outline-offset:2px}
+.assignment-stitch-page .assignment-picker input:focus-visible{outline:2px solid #a7472a;outline-offset:2px;box-shadow:none}
+.assignment-stitch-page .assignment-submit-hint{background:#f4eee7;border-radius:8px;padding:12px;color:#65513f;font-size:13px}
+.assignment-stitch-page .travela-brand-mark{filter:grayscale(1) sepia(1) saturate(3) hue-rotate(335deg)}
+.assignment-stitch-page .nav.toggle a,.assignment-stitch-page .sidebar-footer a{color:#a7472a}
+.assignment-stitch-page .top_nav a[aria-label^="Thông báo"]{background:#f4eae2!important;color:#a7472a!important}
+.assignment-stitch-page .top_nav a[aria-label^="Thông báo"]>span,.assignment-stitch-page .top_nav .badge{background:#a7472a!important;color:white}
+.assignment-stitch-page .guide-assignment-page .assignment-step .form-control{border-color:#dfcdbc;background:#fcfaf8;color:#40382f}
+.assignment-stitch-page .guide-assignment-page .assignment-step .form-control:focus{border-color:#a7472a;box-shadow:0 0 0 3px #a7472a18}
+.assignment-stitch-page .assignment-comparison .assignment-step:nth-child(2)>header{background:#f5eee7;border-color:#eaded3}
+.assignment-stitch-page .assignment-comparison .assignment-step:nth-child(2) .assignment-step-number{background:#a7472a;color:white}
+.assignment-stitch-page .assignment-step>header{padding:18px;border-color:#eaded3}
+.assignment-stitch-page .assignment-step-body{padding:18px;gap:16px}
+.assignment-stitch-page #group-languages,.assignment-stitch-page #guide-capabilities{background:#faf7f2;border-color:#eaded3;color:#51483f;padding:14px}
+.assignment-stitch-page #language-match.alert-info{background:#f4eee7;border:1px solid #dfcdbc;color:#66513e}
+.assignment-stitch-page .guide-assignment-page .assignment-step small,.assignment-stitch-page .guide-section-description,.assignment-stitch-page .assignment-step header p{font-size:13px;color:#655b50}
+.assignment-stitch-page .guide-assign-form>.assignment-step>.assignment-step-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.assignment-stitch-page .guide-assign-form>.assignment-step>.assignment-step-body>.form-group:first-child{grid-column:1/-1!important}
+.assignment-stitch-page .guide-assignment-page .assignment-save{display:flex;flex-direction:column;align-items:stretch;width:100%;float:none;margin:0;padding:18px 0 0;gap:16px;border-color:#eaded3}
+.assignment-stitch-page .guide-assignment-page .assignment-save .form-group{width:100%;max-width:none;margin:0}
+.assignment-stitch-page .guide-assignment-page .assignment-save p{font-size:13px;color:#655b50}
+.assignment-stitch-page .guide-assignment-page .assignment-save .btn{width:100%;min-width:0;white-space:normal}
+.assignment-stitch-page .guide-assignment-table-wrap{border-color:#eaded3}
+.assignment-stitch-page .badge-info{background:#f1e5d8;color:#854329}
+.assignment-stitch-page .btn-danger,.assignment-stitch-page .btn-success{background:#f4eee7;border-color:#dfcdbc;color:#854329}
+.assignment-records>summary{cursor:pointer;color:#854329;font-size:16px;font-weight:600;padding:4px 0}
+.assignment-records>summary small{display:block;margin-top:8px;font-weight:400;font-size:13px}
+.assignment-records[open]>summary{border-bottom:1px solid #eaded3;padding-bottom:18px;margin-bottom:20px}
+.assignment-stitch-page .pickup-dialog{border-color:#dfcdbc;color:#40382f}
+.assignment-stitch-page .pickup-dialog>header{background:#f4eee7;border-color:#eaded3}
+@media(max-width:600px){.assignment-stitch-page .guide-assign-form>.assignment-step>.assignment-step-body{grid-template-columns:1fr}}
+@media(max-width:1199px){.assignment-stitch-page .assignment-workspace{grid-template-columns:1fr}.assignment-editor-column{order:2}.assignment-records-column{order:3}}
+@media(max-width:600px){.assignment-filters{grid-template-columns:1fr}.assignment-group{flex-direction:column}.assignment-group-action{flex-direction:row;flex-wrap:wrap;align-items:center}.assignment-stitch-page .form-control{font-size:16px}.assignment-stitch-page .btn{min-height:44px}}

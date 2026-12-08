@@ -1,0 +1,70 @@
+.guide-assignment-page .guide-assign-form{display:flex;flex-direction:column;gap:24px}
+.assignment-comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.assignment-native-select{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.assignment-picker{width:100%;min-width:0}
+.assignment-picker-trigger{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;width:100%;min-height:48px;padding:12px 14px;border:1px solid #d8cdeb;border-radius:10px;background:#fff;color:#382a50;font-size:14px;font-weight:600;line-height:1.6;overflow-wrap:anywhere}
+.assignment-picker-trigger::after{content:'⌄';font-size:19px;flex-shrink:0;color:#7956be}
+.assignment-picker-trigger[aria-expanded=true]{border-color:#8f6bd7;box-shadow:0 0 0 3px #8f6bd716}
+.assignment-picker-trigger:disabled{background:#f5f4f7;color:#8e8698;cursor:not-allowed}
+.assignment-picker-panel{margin-top:10px;padding:12px;background:#fff;border:1px solid #dfd6ed;border-radius:12px;box-shadow:0 8px 24px #4933660b}
+.assignment-picker-panel[hidden]{display:none}
+.assignment-picker-count{font-size:12px;color:#80748c;margin:10px 2px}
+.assignment-picker-results{max-height:340px;overflow-y:auto;overscroll-behavior:contain;display:grid;gap:7px}
+.assignment-picker-option{display:flex;flex-direction:column;gap:5px;width:100%;text-align:left;padding:13px;border:1px solid #eae5f0;border-radius:9px;background:#fff;color:#382e49;line-height:1.6;white-space:normal;overflow-wrap:anywhere}
+.assignment-picker-option strong{font-size:13px;font-weight:600}
+.assignment-picker-option span{font-size:12px;color:#766882}
+.assignment-picker-option small{font-size:11px!important;color:#337655!important;margin-top:0!important}
+.assignment-picker-option:hover:not(:disabled){background:#f7f3ff;border-color:#c9b7eb}
+.assignment-picker-option[aria-pressed=true]{background:#eee7fc;border-color:#a88bdc;box-shadow:inset 3px 0 #7650bd}
+.assignment-picker-option:disabled{background:#f5f4f6;color:#8d8494;cursor:not-allowed}
+.assignment-picker-option:disabled small{color:#ae5360!important}
+.assignment-picker button:focus-visible{outline:3px solid #aa8ddc;outline-offset:-3px}
+.assignment-step{min-width:0;border:1px solid #e3dfed;border-radius:16px;background:#fff;overflow:hidden}
+.assignment-step>header{display:flex;align-items:flex-start;gap:14px;padding:22px 24px;background:#f7f5fc;border-bottom:1px solid #eae5f3}
+.assignment-step-number{display:flex;align-items:center;justify-content:center;flex:0 0 34px;height:34px;border-radius:11px;background:#e8e0fc;color:#6541c8;font-size:16px;font-weight:700}
+.guide-assignment-page .assignment-step h3{margin:0 0 6px;font-size:18px;font-weight:700;color:#322743}
+.assignment-step header p{margin:0;color:#80748e;font-size:12px;line-height:1.7}
+.assignment-step-body{display:grid;grid-template-columns:1fr;gap:22px;padding:24px}
+.guide-assignment-page .guide-assign-form .form-group{grid-column:auto!important;min-width:0}
+.guide-assignment-page .assignment-step .form-control{min-height:46px;height:auto;padding:11px 12px;font-size:14px;border-radius:10px;border:1px solid #ddd6eb;background:#fff;width:100%;max-width:100%}
+.guide-assignment-page .assignment-step .form-control:focus{border-color:#9276dc;box-shadow:0 0 0 3px #9276dc18}
+.guide-assignment-page .assignment-step label{font-size:13px;font-weight:600;color:#51435f}
+.guide-assignment-page .assignment-step small{display:block;font-size:12px;line-height:1.7;color:#82758e;margin-top:7px}
+.assignment-step .form-control-plaintext{padding:0;margin:0;font-size:14px;line-height:1.7;color:#332944}
+.assignment-comparison .assignment-step:nth-child(2)>header{background:#f0f7f3;border-color:#dceae2}
+.assignment-comparison .assignment-step:nth-child(2) .assignment-step-number{background:#daeee3;color:#2b7651}
+#group-languages,#guide-capabilities{padding:18px;margin:0;border-radius:12px;font-size:14px;line-height:1.95;overflow-wrap:anywhere}
+#group-languages{background:#f5f1fc;border:1px solid #e9e1f6}
+#guide-capabilities{background:#eff7f2;border:1px solid #dcece2}
+.guide-assignment-page #assignment-guide-status{font-size:13px;line-height:1.7;padding:12px 14px;background:#f6f7fa;border-radius:9px;margin:12px 0}
+.guide-assign-form>.assignment-step>.assignment-step-body{grid-template-columns:repeat(3,minmax(0,1fr))}
+.guide-assign-form>.assignment-step .form-group:last-child{grid-column:1/-1!important}
+.guide-assignment-page .assignment-step textarea.form-control{min-height:100px;resize:vertical}
+.assignment-save{display:flex;align-items:center;justify-content:space-between;gap:28px;border-top:1px solid #e9e4f2;padding-top:22px}
+.assignment-save .form-group{max-width:650px}
+.assignment-save p{font-size:12px;line-height:1.8;color:#7c7089;margin:0}
+.guide-assignment-page .assignment-save .btn{flex-shrink:0;min-width:180px;min-height:46px;margin:0;padding:12px 22px;border-radius:10px;font-size:14px;font-weight:600}
+.guide-assignment-page .guide-assignment-table{font-size:13px}
+.guide-assignment-page .guide-assignment-table td{vertical-align:middle;padding:16px 12px}
+.guide-assignment-page .guide-assignment-table-wrap{border:1px solid #e5dfed;border-radius:12px;overflow:auto}
+@media(max-width:1100px){.assignment-comparison{grid-template-columns:1fr}.guide-assign-form>.assignment-step>.assignment-step-body{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+ .assignment-step>header,.assignment-step-body{padding:18px}
+ .guide-assign-form>.assignment-step>.assignment-step-body{grid-template-columns:1fr}
+ .assignment-save{flex-direction:column;align-items:stretch;gap:16px}
+ .guide-assignment-page .assignment-step .form-control{font-size:16px}
+ .guide-assignment-page .assignment-save .btn{width:100%}
+}
+.pickup-dialog{width:540px;max-width:calc(100vw - 32px);max-height:85vh;overflow:auto;padding:0;border:1px solid #e4dced;border-radius:18px;background:#fff;color:#382b49;box-shadow:0 24px 80px #24153938}
+.pickup-dialog::backdrop{background:#21193280;backdrop-filter:blur(2px)}
+.pickup-dialog>header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:24px;border-bottom:1px solid #ece6f3;background:#f8f5fd}
+.pickup-dialog h3{font-size:20px;font-weight:700;margin:0 0 8px}
+.pickup-dialog header p{font-size:13px;margin:0;color:#80718b}
+.pickup-dialog header button{background:transparent;border:0;font-size:28px;line-height:1;width:36px;height:36px;color:#786389}
+.pickup-dialog-form{padding:24px}
+.pickup-dialog-form label{display:block;font-weight:600;font-size:13px;margin:16px 0 8px}
+.pickup-dialog-form p{font-size:14px;line-height:1.8}
+.pickup-dialog-form .form-control{height:46px;border:1px solid #dcd1e9;border-radius:10px;font-size:16px;padding:10px 12px;width:100%}
+.pickup-dialog-form footer{display:flex;justify-content:flex-end;gap:12px;margin-top:26px;padding-top:20px;border-top:1px solid #ede6f2}
+.pickup-dialog-form .btn{margin:0;border-radius:9px;min-height:42px;padding:10px 16px}
+.pickup-dialog button:focus-visible{outline:3px solid #ac8cdb;outline-offset:2px}

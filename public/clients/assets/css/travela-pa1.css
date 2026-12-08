@@ -1,0 +1,16 @@
+body img.travela-pa1-logo{display:block;width:148px;height:auto;max-width:100%;object-fit:contain;flex-shrink:0}
+body.cinema-home:not(.header-scrolled) .site-header .brand img.travela-pa1-logo{filter:brightness(0) invert(1)}
+body.cinema-home.header-scrolled .site-header .brand img.travela-pa1-logo{filter:none}
+body .brand:has(.travela-pa1-logo),body .auth-brand:has(.travela-pa1-logo){gap:0}
+body .auth-brand img.travela-pa1-logo{width:160px}
+body .dashboard-brand img.travela-pa1-logo{width:160px}
+body .admin-login-brand:has(.travela-pa1-logo){display:inline-block;align-self:flex-start;background:#fffdfb;padding:12px 16px;border-radius:10px;color:#352a23}
+body .admin-login-brand img.travela-pa1-logo{width:180px}
+body .admin-login-brand small{color:#756659;font-size:10px}
+body .shell-brand:has(.travela-pa1-logo){display:block;min-width:0}
+body .shell-brand img.travela-pa1-logo{width:170px}
+body .shell-brand small{font-size:9px;text-align:center;margin-top:6px;color:#756659}
+body .shell-brand .travela-pa1-mark{display:none;width:36px;height:36px}
+body .footer-logo img.travela-pa1-logo,body footer .brand img.travela-pa1-logo{background:#fffdfb;border-radius:8px;padding:8px;width:176px}
+@media(min-width:992px){body.shell-collapsed .shell-brand img.travela-pa1-logo,body.shell-collapsed .shell-brand small{display:none}body.shell-collapsed .shell-brand .travela-pa1-mark{display:block}}
+@media(max-width:600px){body img.travela-pa1-logo{width:128px}body .auth-brand img.travela-pa1-logo{width:132px}body .dashboard-brand img.travela-pa1-logo{width:140px}}

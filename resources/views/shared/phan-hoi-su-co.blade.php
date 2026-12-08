@@ -1,0 +1,4 @@
+<p><strong class="incident-status is-{{ $report->status ?? 'pending' }}">Trạng thái: {{ ['pending'=>'Chưa xử lý','in_progress'=>'Đang xử lý','resolved'=>'Đã xử lý'][$report->status ?? 'pending'] ?? 'Chưa xử lý' }}</strong></p>
+@if(!empty($report->admin_response))
+<div class="incident-response" style="background:#f5f2fc;padding:16px;border-radius:12px;margin:12px 0"><strong>Phản hồi mới nhất từ quản trị viên</strong><p style="white-space:pre-wrap;overflow-wrap:anywhere">{{ $report->admin_response }}</p><small>Người xử lý: {{ $report->handled_by }} · {{ \Carbon\Carbon::parse($report->handled_at)->timezone('Asia/Ho_Chi_Minh')->format('d/m/Y H:i') }}</small>@if(!empty($report->resolved_at))<p>Hoàn tất: {{ \Carbon\Carbon::parse($report->resolved_at)->timezone('Asia/Ho_Chi_Minh')->format('d/m/Y H:i') }}</p>@endif</div>
+@endif

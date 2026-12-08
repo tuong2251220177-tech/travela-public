@@ -1,0 +1,84 @@
+body.editorial-catalog { background: #faf8f5; color: #0e2942; font-family: 'Plus Jakarta Sans', sans-serif; }
+.editorial-catalog .catalog-intro { padding: 28px 0 52px; background: linear-gradient(90deg, #faf8f5 18%, #faf8f5d9 55%, #faf8f52b), url('../images/hero/halong-gemini.svg') center 48% / cover; border-bottom: 1px solid #e7e4df; }
+.catalog-breadcrumb { display: flex; gap: 12px; align-items: center; font-size: 13px; margin-bottom: 34px; color: #52606b; }
+.editorial-catalog .catalog-intro h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(38px, 4vw, 58px); line-height: 1.15; margin: 16px 0 22px; letter-spacing: -1.5px; color: #0e2942; }
+.catalog-intro h1 em { font-weight: 500; color: #a33d28; }
+.catalog-intro p { font-size: 15px; color: #475664; line-height: 1.8; }
+.catalog-intro-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.catalog-intro-links a { padding: 10px 18px; border: 1px solid #d8dad9; background: #ffffffd9; color: #0e2942; border-radius: 30px; font-size: 13px; }
+.catalog-intro-links a[aria-current], .catalog-intro-links a:hover { background: #0e2942; border-color: #0e2942; color: #fff; }
+.editorial-catalog .catalog-content { display: grid; grid-template-columns: 255px minmax(0, 1fr); gap: 32px; padding-top: 48px; padding-bottom: 72px; }
+.catalog-sidebar, .catalog-results { min-width: 0; }
+.catalog-filter-panel { border: 1px solid #e7e4df; border-radius: 16px; background: #fff; overflow: hidden; }
+.catalog-filter-panel summary { display: flex; align-items: center; justify-content: space-between; padding: 20px; cursor: pointer; list-style: none; font-size: 15px; font-weight: 700; }
+.catalog-filter-panel summary::-webkit-details-marker { display: none; }
+.catalog-filter-panel summary i { margin-right: 8px; }
+.catalog-filter-panel[open] summary { border-bottom: 1px solid #eeece8; }
+.catalog-filter-body { padding: 0 20px 4px; }
+.catalog-reset { display: block; padding-top: 18px; font-size: 13px; color: #a33d28; text-align: right; }
+.editorial-catalog .catalog-sidebar .widget { padding: 22px 0; margin: 0; border: 0; border-bottom: 1px solid #eeece8; background: none; border-radius: 0; min-width: 0; }
+.editorial-catalog .catalog-sidebar .widget:last-child { border-bottom: 0; }
+.editorial-catalog .catalog-sidebar .widget-title { font-family: 'Plus Jakarta Sans', sans-serif; float: none; width: auto; font-size: 14px; font-weight: 700; margin: 0 0 16px; padding: 0; color: #0e2942; }
+.editorial-catalog .radio-filter { list-style: none; padding: 0; margin: 0; }
+.editorial-catalog .radio-filter li { display: flex; align-items: center; gap: 9px; margin: 0; padding: 0; min-height: 42px; }
+.editorial-catalog .radio-filter input { appearance: auto; position: static; opacity: 1; width: 17px; height: 17px; margin: 0; flex-shrink: 0; accent-color: #0e2942; }
+.editorial-catalog .radio-filter label { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex: 1; font-size: 13px; color: #475664; cursor: pointer; padding: 9px 0; margin: 0; }
+.editorial-catalog .radio-filter label:before, .editorial-catalog .radio-filter label:after { display: none; }
+.editorial-catalog .radio-filter label > span:not(.catalog-stars) { background: #f2f0ec; padding: 0 7px; border-radius: 6px; font-size: 12px; }
+.editorial-catalog .radio-filter .catalog-stars { color: #976012; letter-spacing: 2px; }
+.editorial-catalog .price-filter-wrap { padding-top: 8px; }
+.editorial-catalog .price-slider-range { margin: 10px 8px 22px; background: #e7e4df; height: 5px; border: 0; }
+.editorial-catalog .ui-slider-range { background: #0e2942; }
+.editorial-catalog .ui-slider-handle { border: 2px solid #0e2942; background: white; border-radius: 50%; width: 18px; height: 18px; top: -7px; }
+.editorial-catalog .price { display: block; color: #52606b; font-size: 12px; }
+.editorial-catalog #price { display: block; width: 100%; padding: 6px 0 0; border: 0; background: none; color: #0e2942; font-size: 13px; font-weight: 600; }
+.catalog-help { margin-top: 24px; padding: 24px; border-radius: 14px; background: #0e2942; color: #fff; }
+.editorial-catalog .catalog-help .eyebrow { color: #f7b9a5; }
+.editorial-catalog .catalog-help h2 { font-size: 25px; color: #fff; line-height: 1.3; margin: 16px 0; }
+.catalog-help p { color: #d2dce4; font-size: 13px; line-height: 1.8; }
+.catalog-help a { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; background: #ff6b4a; color: #172b3d; border-radius: 8px; padding: 12px 16px; font-size: 13px; font-weight: 700; }
+.catalog-toolbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; padding-bottom: 25px; }
+.editorial-catalog .catalog-toolbar h2 { font-size: 27px; line-height: 1.3; margin: 8px 0 0; }
+.catalog-sort { flex-shrink: 0; }
+.catalog-sort label { display: block; font-size: 12px; color: #52606b; margin-bottom: 7px; }
+.editorial-catalog #sorting_tours { display: block !important; padding: 11px 30px 11px 12px; border: 1px solid #dddcd8; border-radius: 8px; background: #fff; color: #0e2942; font-size: 13px; width: 190px; }
+.catalog-sort .nice-select { display: none !important; }
+.editorial-catalog #tours-container { display: flex; flex-wrap: wrap; margin: 0 -10px; row-gap: 24px; }
+.editorial-catalog #tours-container > .catalog-card-column { padding: 0 10px; width: 50%; flex: 0 0 50%; margin: 0; }
+.editorial-catalog .tour-card { height: 100%; margin: 0; }
+.editorial-catalog .tour-image { height: 235px; }
+.editorial-catalog .tour-card h3 { font-size: 21px; }
+.editorial-catalog .tour-body { padding: 20px; }
+.editorial-catalog .tour-bottom { padding-top: 16px; }
+.editorial-catalog .tour-grid-wrap { position: relative; min-height: 200px; }
+.editorial-catalog .pagination-tours { margin: 12px 0 0; padding: 15px 0; gap: 8px; }
+.editorial-catalog .pagination-tours .page-link { display: grid; place-items: center; min-width: 42px; height: 42px; border: 1px solid #e7e4df; background: white; border-radius: 8px; color: #0e2942; font-size: 14px; }
+.editorial-catalog .pagination-tours .active .page-link { background: #0e2942; color: #fff; border-color: #0e2942; }
+.editorial-catalog .catalog-empty { text-align: center; padding: 55px 24px; border: 1px dashed #d8dad9; border-radius: 16px; background: #fff; }
+.editorial-catalog .catalog-empty h3 { font-size: 25px; }
+.editorial-catalog .catalog-empty p { color: #52606b; font-size: 14px; }
+.editorial-catalog .catalog-filter-panel summary:focus-visible { outline: 3px solid #c74d32; outline-offset: -4px; }
+@media (max-width: 1000px) {
+    .editorial-catalog .catalog-content { grid-template-columns: 220px minmax(0, 1fr); gap: 24px; }
+    .catalog-toolbar { align-items: flex-start; flex-direction: column; }
+    .editorial-catalog .tour-image { height: 190px; }
+    .editorial-catalog .tour-bottom { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 767px) {
+    .editorial-catalog .catalog-content { grid-template-columns: 1fr; padding-top: 28px; padding-bottom: 48px; }
+    .editorial-catalog .catalog-intro { padding-bottom: 34px; background-image: linear-gradient(90deg, #faf8f5ef, #faf8f5cc), url('../images/hero/halong-gemini.svg'); }
+    .catalog-breadcrumb { margin-bottom: 25px; }
+    .catalog-help { display: none; }
+    .catalog-filter-body { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+    .catalog-reset { grid-column: 1 / -1; }
+    .catalog-sort { width: 100%; }
+    .editorial-catalog #sorting_tours { width: 100%; font-size: 16px; }
+    .editorial-catalog .tour-bottom { flex-direction: row; }
+}
+@media (max-width: 540px) {
+    .editorial-catalog #tours-container > .catalog-card-column { width: 100%; flex-basis: 100%; }
+    .editorial-catalog .tour-image { height: 240px; }
+    .catalog-filter-body { grid-template-columns: 1fr; }
+    .catalog-intro-links { gap: 8px; }
+    .catalog-intro-links a { font-size: 12px; padding: 10px 13px; }
+}

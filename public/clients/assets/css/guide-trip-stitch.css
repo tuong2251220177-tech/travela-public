@@ -1,0 +1,54 @@
+.guide-trip-page .guide-detail-layout{max-width:1200px}
+.guide-trip-page .guide-page-heading{font-size:13px;color:#766f66}
+.guide-trip-page .guide-shortcuts{border-bottom:1px solid #eaded3;padding-bottom:16px;gap:8px}
+.guide-trip-page .guide-shortcuts a{background:transparent;border:0}
+.guide-trip-page .guide-shortcuts a:hover{background:#f4eae2;text-decoration:none}
+.detail-hero-heading{display:flex;align-items:center;justify-content:space-between;gap:32px;margin-bottom:26px}
+.guide-trip-page h1{font-size:32px;margin:12px 0}
+.detail-hero-heading p{color:#766f66;margin-bottom:0}
+.detail-cover{width:240px;height:170px;object-fit:cover;border-radius:10px}
+.detail-overview .row{margin:0;background:#faf8f5;border-radius:10px;padding:20px 6px}
+.detail-overview .row p{margin-bottom:10px;font-size:14px}
+.detail-overview .row strong{color:#766f66;font-weight:500}
+.detail-planning{display:block;margin-bottom:24px}
+.detail-contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.detail-contact .card{margin-bottom:0!important}
+.guide-trip-page .card-header{border-bottom:0;padding-bottom:12px}
+.guide-trip-page .card-header h2,.guide-trip-page .card-header h5{font-size:24px;border-left:3px solid #a7472a;padding-left:12px}
+.guide-trip-page .card-header p{font-size:13px;margin-top:12px}
+.detail-contact .card-body{padding:22px}
+.detail-contact h2{font-size:20px;margin:12px 0}
+.detail-contact p,.detail-contact li{font-size:13px;color:#6c6258}
+.detail-contact ul{padding-left:18px;line-height:1.9}
+.guide-trip-page .detail-hotline{background:#f7ece4}
+.guide-trip-page .guide-itinerary-stage{border:0;border-bottom:1px solid #eaded3;border-radius:0}
+.guide-trip-page .guide-itinerary-stage summary{background:#f8f5f1;padding:18px;font-size:15px}
+.guide-trip-page .guide-itinerary-text{font-size:14px;line-height:1.9}
+.guide-trip-page .detail-status{margin-top:28px}
+.guide-trip-page .detail-status .row>.col-md-3:first-child{flex:0 0 50%;max-width:50%}
+.guide-trip-page .detail-status textarea{background:#faf8f5}
+.detail-submit{display:flex;justify-content:flex-end;margin-top:22px}
+.detail-progress{display:grid;grid-template-columns:repeat(3,1fr);padding:0;margin:0 0 28px;list-style:none;text-align:center}
+.detail-progress li{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;padding:14px 8px;border-top:2px solid #eaded3;color:#766f66}
+.detail-progress li>span{display:grid;place-items:center;width:28px;height:28px;background:#eee7df;border-radius:50%}
+.detail-progress [aria-current]{border-color:#a7472a;color:#a7472a;font-weight:700}
+.detail-progress [aria-current]>span{background:#a7472a;color:#fff}
+.guide-trip-page .table thead th{background:#f5eee6;border:0;font-size:14px;vertical-align:middle}
+.guide-trip-page .table-bordered{border:0}
+.guide-trip-page .table-bordered td{border:0;border-bottom:1px solid #eaded3;padding:16px 12px}
+.guide-trip-page .table tbody tr:nth-child(even){background:#fcfaf7}
+.guide-trip-page .table{font-size:14px}
+.guide-trip-page .table small{font-size:12px}
+.guide-trip-page .table .form-control{font-size:14px}
+.guide-trip-page .btn-outline-danger,.guide-trip-page .btn-outline-success{color:#854329;border-color:#dfcdbc;background:#f4eee7;border-radius:7px;padding:9px 14px;font-size:13px}
+.guide-trip-page .btn-outline-danger:hover,.guide-trip-page .btn-outline-success:hover{background:#eaded3;color:#71391e}
+.guide-trip-page .table .btn-success{background:#a7472a;border-color:#a7472a;color:#fff;padding:9px 14px;border-radius:7px}
+.attendance-editor{min-width:180px}
+.attendance-editor summary{cursor:pointer;color:#a7472a;background:#f4eee7;border:1px solid #dfcdbc;padding:10px 12px;border-radius:7px;font-size:13px;font-weight:600}
+.attendance-editor[open] summary{margin-bottom:12px}
+.attendance-editor form{min-width:220px}
+.guide-trip-page #trip-incidents{max-width:100%;margin-top:28px}
+.guide-trip-page #trip-incidents article{background:#faf8f5;border-color:#eaded3!important}
+.guide-trip-page #trip-overview{scroll-margin-top:120px}
+@media(max-width:991px){.detail-planning{grid-template-columns:1fr}.detail-contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.detail-contact .card{margin-bottom:0!important}.detail-cover{width:200px}.guide-trip-page #trip-overview{scroll-margin-top:185px}}
+@media(max-width:600px){.detail-hero-heading{flex-direction:column;align-items:stretch;gap:20px}.detail-cover{width:100%;height:190px}.detail-contact{grid-template-columns:1fr}.guide-trip-page h1{font-size:26px}.guide-trip-page .detail-status .row>.col-md-3:first-child{max-width:100%;flex:0 0 100%}.detail-submit .btn{width:100%}.guide-trip-page .card-header>.d-flex{flex-wrap:wrap;gap:16px}.guide-trip-page .table{min-width:900px}.guide-trip-page .guide-shortcuts{flex-wrap:nowrap;overflow-x:auto}.guide-trip-page .guide-shortcuts a{white-space:nowrap}}

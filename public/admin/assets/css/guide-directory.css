@@ -1,0 +1,58 @@
+.guide-directory .x_panel{border:1px solid #e6e4ef;border-radius:18px;box-shadow:none;padding:24px}
+.guide-directory .x_title{padding:0 0 20px;border-bottom:1px solid #eceaf4;margin-bottom:22px}
+.guide-directory .x_title h2{font-size:24px;font-weight:700}
+.guide-directory .x_title h2 small{font-size:13px;margin-left:12px}
+.guide-directory .x_content>form.row{margin:22px 0;padding:20px 10px 4px;background:#f6f5fa;border:1px solid #ebe8f3;border-radius:14px}
+.guide-directory-list{display:grid;gap:20px;clear:both;margin-top:24px}
+.guide-person{border:1px solid #e2deed;border-radius:16px;background:white;overflow:hidden}
+.guide-person-header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 26px}
+.guide-person-identity{display:flex;align-items:center;gap:16px;min-width:0}
+.guide-person-avatar{display:flex;align-items:center;justify-content:center;flex:0 0 52px;height:52px;border-radius:16px;background:#ede7fc;color:#6241c7;font-size:24px;font-weight:700}
+.guide-directory .guide-person h3{font-size:18px;margin:0 0 5px;font-weight:700;color:#29213f}
+.guide-person-identity span:not(.guide-person-avatar){color:#79718b;font-size:12px}
+.guide-person-identity p{margin:5px 0 0;font-size:13px;overflow-wrap:anywhere}
+.guide-state{border-radius:30px;padding:7px 13px;font-size:12px;font-weight:700;white-space:nowrap}
+.guide-state.is-active{background:#e4f4eb;color:#26714c}
+.guide-state.is-disabled{background:#f0edf3;color:#6c5d76}
+.guide-person-overview{display:grid;grid-template-columns:1.1fr .7fr 1.2fr;gap:22px;margin:0 26px;padding:18px 0;border-top:1px solid #eeeaf4;border-bottom:1px solid #eeeaf4}
+.guide-person-overview>div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.guide-person-overview span{font-size:12px;color:#81768e}
+.guide-person-overview strong,.guide-person-overview a{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.guide-person-overview small{font-size:11px;color:#81768e}
+.guide-person-actions{display:flex;align-items:center;gap:8px;padding:16px 26px}
+.guide-person-actions form{margin:0}
+.guide-directory .guide-person .btn{margin:0;border-radius:8px;min-height:36px;padding:8px 14px;font-size:13px}
+.guide-directory .guide-person .btn-danger{background:#fff0f1;border-color:#f4cdd1;color:#b83d50}
+.guide-directory .guide-person .btn-warning{background:#fff6e5;border-color:#f2dfb7;color:#8c631a}
+.guide-person-section{border-top:1px solid #eeeaf4}
+.guide-person-section>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 26px;font-size:14px;font-weight:600;color:#5635b0;cursor:pointer;list-style:none;background:#fcfbff}
+.guide-person-section>summary::-webkit-details-marker{display:none}
+.guide-person-section>summary span{font-size:12px;font-weight:400;color:#807491}
+.guide-person-section>summary::after{content:'+';font-size:20px}
+.guide-person-section[open]>summary::after{content:'−'}
+.guide-person-section>summary:focus-visible{outline:3px solid #a28ae0;outline-offset:-3px}
+.guide-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;padding:24px 26px}
+.guide-facts dt{font-size:12px;color:#82758e;margin-bottom:8px;font-weight:500}
+.guide-facts dd{font-size:14px;color:#302741;overflow-wrap:anywhere;margin:0}
+.guide-status-form{display:flex;align-items:flex-end;gap:12px;padding:18px 26px;border-top:1px solid #eeeaf4}
+.guide-status-form label{margin:0;font-size:12px;color:#766a85;flex:1;max-width:320px}
+.guide-status-form select{margin-top:7px}
+.guide-directory .guide-person-edit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:26px}
+.guide-person-edit .form-group{margin:0;min-width:0}
+.guide-directory .guide-person-edit label{display:block;font-size:13px;font-weight:600;margin-bottom:8px}
+.guide-directory .form-control{height:auto;min-height:42px;border:1px solid #ded8ea;border-radius:9px;padding:10px 12px;font-size:14px;background:#fff}
+.guide-directory textarea.form-control{min-height:92px;resize:vertical}
+.guide-directory input[type=file]{padding:8px;font-size:12px}
+.guide-directory .guide-person-edit>button{grid-column:1/-1;justify-self:start;min-width:160px}
+.guide-directory .guide-person-edit>p{grid-column:1/-1;background:#fff6e6;padding:14px;border-radius:10px;margin:0}
+.guide-directory-empty{text-align:center;padding:48px;background:#f7f5fb;border-radius:14px;color:#71637e}
+@media(max-width:767px){
+ .guide-directory .x_panel{padding:14px}
+ .guide-person-header{padding:18px;align-items:flex-start;flex-wrap:wrap}
+ .guide-person-overview{margin:0 18px;grid-template-columns:1fr 1fr;gap:18px}
+ .guide-person-overview>div:last-child{grid-column:1/-1}
+ .guide-facts,.guide-directory .guide-person-edit{grid-template-columns:1fr;padding:18px}
+ .guide-person-actions,.guide-person-section>summary,.guide-status-form{padding:16px 18px}
+ .guide-status-form{flex-wrap:wrap}
+ .guide-directory .form-control{font-size:16px}
+}

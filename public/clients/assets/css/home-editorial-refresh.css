@@ -1,0 +1,59 @@
+body.home-refresh { background: #fff; color: #302820; }
+.home-refresh main > .section, .home-refresh main > section > .section { padding-top: 88px; padding-bottom: 88px; }
+.home-refresh .section h2, .home-refresh .home-introduction h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(28px, 3vw, 42px); font-weight: 500; line-height: 1.25; letter-spacing: -.6px; text-transform: none; }
+.home-refresh .section-heading { align-items: end; gap: 28px; margin-bottom: 36px; }
+.home-refresh .section-heading p, .home-refresh .center-heading p { max-width: 620px; color: #72665c; font-size: 15px; line-height: 1.8; }
+.home-refresh .eyebrow { color: #a7472a; background: none; padding: 0; font-size: 10px; letter-spacing: 2px; }
+.home-refresh .home-introduction { background: #fff; padding: 88px 24px 32px; }
+.home-refresh .home-introduction-inner { max-width: 800px; }
+.home-refresh .home-introduction h2 { margin-bottom: 26px; }
+.home-refresh .home-introduction p { font-family: 'Open Sans', sans-serif; font-size: 16px; line-height: 1.9; letter-spacing: 0; color: #72665c; text-wrap: pretty; }
+.home-refresh .home-introduction-contact { background: transparent; color: #a7472a; border: 0; border-bottom: 1px solid #c7a28c; padding: 12px 0; }
+.home-refresh .pastel-tour-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 32px 24px; }
+.home-refresh .pastel-tour-item { min-width: 0; }
+.home-refresh .tour-card { height: 100%; display: flex; flex-direction: column; border: 1px solid #ece4dd; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: none; }
+.home-refresh .tour-card .tour-image { height: auto; aspect-ratio: 4/3; border-radius: 0; }
+.home-refresh .tour-image img { width: 100%; height: 100%; object-fit: cover; }
+.home-refresh .tour-body { display: flex; flex-direction: column; flex: 1; padding: 24px; }
+.home-refresh .tour-body h3 { font-size: 20px; line-height: 1.45; margin: 12px 0; min-height: 0; }
+.home-refresh .tour-bottom { margin-top: auto; padding-top: 22px; }
+.home-refresh .tour-bottom strong { color: #a7472a; font-size: 23px; }
+.home-refresh .region-tabs { flex-wrap: wrap; }
+.home-refresh .pastel-destinations { background: #f8f5f0; }
+.home-refresh .editorial-destinations { display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: repeat(2,260px); gap: 20px; }
+.home-refresh .editorial-destination { min-height: 0; height: auto; border-radius: 8px; overflow: hidden; }
+.home-refresh .editorial-destination:first-child { grid-row: span 2; }
+.home-refresh .editorial-destination h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 34px; }
+.home-refresh .pastel-why { background: #fff; }
+.home-refresh .why-grid { gap: 28px; margin-top: 42px; }
+body.home-refresh .pastel-why .why-grid > .why-card { background: #fff; border: 1px solid #ece4dd; border-radius: 10px; box-shadow: none; padding: 24px; height: 100%; }
+.home-refresh .pastel-why .why-card > i { background: #f7ece4; color: #a7472a; }
+.home-refresh .why-card h3 { font-size: 17px; }
+.home-refresh .why-card p { font-size: 14px; line-height: 1.8; color: #72665c; }
+.home-refresh .private-journey { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 64px; border-top: 1px solid #ece4dd; }
+.home-refresh .private-journey > img { width: 100%; height: 470px; object-fit: cover; border-radius: 8px; }
+.home-refresh .private-journey-copy h2 { margin: 20px 0 24px; }
+.home-refresh .private-journey-copy p { font-size: 16px; line-height: 1.9; color: #72665c; margin-bottom: 30px; }
+.home-refresh .private-journey .button { background: #a7472a; color: #fff; border-radius: 6px; padding: 16px 24px; }
+.home-refresh .pastel-inspiration { background: #f8f5f0; }
+.home-refresh .pastel-review { background: #fff; border: 1px solid #e9dfd5; border-radius: 8px; box-shadow: none; padding: 28px; }
+.home-refresh .pastel-review > p { font-size: 15px; line-height: 1.9; }
+.home-refresh .reviews-empty { grid-column: 1/-1; text-align: center; color: #72665c; padding: 32px; }
+.home-refresh .site-footer { background: #29211d; color: #f5ede5; }
+.home-refresh .site-footer a, .home-refresh .site-footer h3 { color: #f5ede5; }
+.home-refresh .site-footer p, .home-refresh .site-footer small { color: #d3c2b5; }
+.home-refresh .site-footer .travela-pa1-logo { filter: brightness(0) invert(1); }
+@media(max-width: 1000px) {
+    .home-refresh .pastel-tour-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .home-refresh .private-journey { gap: 32px; }
+    .home-refresh .section-heading { align-items: start; flex-direction: column; }
+}
+@media(max-width: 600px) {
+    .home-refresh main > .section, .home-refresh main > section > .section { padding-top: 52px; padding-bottom: 52px; }
+    .home-refresh .home-introduction { padding-top: 54px; }
+    .home-refresh .pastel-tour-grid, .home-refresh .private-journey { grid-template-columns: 1fr; }
+    .home-refresh .editorial-destinations { grid-template-columns: 1fr; grid-template-rows: none; }
+    .home-refresh .editorial-destination, .home-refresh .editorial-destination:first-child { grid-row: auto; min-height: 320px; }
+    .home-refresh .private-journey > img { height: 300px; }
+    .home-refresh .why-grid { grid-template-columns: 1fr; gap: 30px; }
+}

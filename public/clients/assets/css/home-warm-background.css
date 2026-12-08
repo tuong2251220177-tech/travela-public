@@ -1,0 +1,30 @@
+/* Continuous dark brown backdrop from the introduction through destinations. */
+body.cinema-home .home-warm-background {
+    background: #000;
+    display: flow-root;
+    color: #fff7ef;
+}
+body.cinema-home .home-warm-background .home-introduction,
+body.cinema-home .home-warm-background #journeys,
+body.cinema-home .home-warm-background #destinations { background: transparent; }
+body.cinema-home .home-warm-background .home-introduction h2,
+body.cinema-home .home-warm-background .section-heading h2 { color: #fffaf5; }
+body.cinema-home .home-warm-background .home-introduction p,
+body.cinema-home .home-warm-background .section-heading p,
+body.cinema-home .home-warm-background .empty-state { color: #e3d5ca; }
+body.cinema-home .home-warm-background .section-heading .eyebrow { color: #ffd37b; background: transparent; }
+body.cinema-home .home-warm-background .home-introduction-inner::before { background: #dca16f; }
+body.cinema-home .home-warm-background .home-introduction-contact {
+    background: #fff8f0; border-color: #fff8f0; color: #302018;
+}
+body.cinema-home .home-warm-background .home-introduction-contact:hover { background: #f2d7bb; border-color: #f2d7bb; }
+body.cinema-home .home-warm-background .region-tabs button {
+    background: #ffffff0a; border-color: #a68b76; color: #f8eade;
+}
+body.cinema-home .home-warm-background .region-tabs button[aria-pressed=true],
+body.cinema-home .home-warm-background .region-tabs button:hover {
+    background: #f2d7bb; border-color: #f2d7bb; color: #302018;
+}
+body.cinema-home .home-warm-background .pastel-link { color: #fff2e5; border-color: #ba9980; }
+body.cinema-home .home-warm-background .pastel-link:hover { background: #fff2e5; color: #302018; }
+body.cinema-home .home-warm-background :is(a, button):focus-visible { outline: 3px solid #efb96f; outline-offset: 4px; }

@@ -1,0 +1,45 @@
+.booking-detail-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:24px;background:#fff;border:1px solid #eaded3;border-radius:12px;margin-bottom:24px}
+.booking-detail-heading h1{font-size:30px;color:#854329;margin:16px 0}
+.booking-status-list{display:flex;gap:10px;flex-wrap:wrap}
+.booking-state{background:#f4eee7;color:#66513f;border-radius:8px;padding:8px 12px;font-size:14px}
+.booking-state.is-success{background:#e7f2e9;color:#376548}
+.booking-detail-page #lich-su-xu-ly,.booking-detail-page #lich-su-xu-ly article,.booking-detail-page .transfer-proof-card{border-color:#eaded3!important}
+.booking-detail-page .booking-detail-help,.booking-detail-page .booking-detail-facts dt,.assignment-stitch-page .booking-detail-page small{font-size:14px;color:#66594d;line-height:1.7}
+.assignment-stitch-page .booking-detail-page .table thead th{font-size:14px;padding:16px 14px}
+.booking-detail-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:24px;align-items:start}
+.booking-detail-main,.booking-detail-aside{display:grid;gap:24px;min-width:0}
+.booking-detail-card{background:#fff;border:1px solid #eaded3;border-radius:12px;padding:24px;min-width:0}
+.booking-detail-card h2{font-size:22px;line-height:1.5;margin:0 0 20px;color:#513c2c}
+.booking-detail-card h3{font-size:23px;line-height:1.5;color:#854329}
+.booking-detail-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:18px;background:#faf6f1;border-radius:10px;margin:20px 0}
+.booking-detail-facts dt{font-size:13px;color:#76604f}
+.booking-detail-facts dd{margin:6px 0 0;font-size:15px;overflow-wrap:anywhere;line-height:1.7}
+.booking-detail-facts.single-column{grid-template-columns:1fr}
+.booking-detail-help{font-size:13px;color:#66594d;line-height:1.7;margin:14px 0}
+.booking-detail-notice{background:#fff4de;padding:16px;border-radius:8px;color:#805a19;line-height:1.7}
+.booking-card-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.booking-table-wrap{overflow-x:auto}
+.booking-passenger-table{min-width:480px}
+.assignment-stitch-page .booking-passenger-table th{font-size:14px;padding:14px}
+.assignment-stitch-page .booking-passenger-table td{font-size:14px;padding:16px 14px;vertical-align:middle;overflow-wrap:anywhere}
+.booking-passenger-table small{display:block;margin-top:6px}
+.booking-money>div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid #eaded3;font-size:14px}
+.booking-money dt{font-weight:500}.booking-money dd{text-align:right;white-space:nowrap;margin:0}
+.booking-money .booking-money-total{background:#f4eee7;padding:16px;border-radius:8px;border:0;font-weight:700;color:#854329}
+.booking-detail-actions{display:grid;gap:12px}
+.booking-detail-actions .btn{margin:0;white-space:normal;min-height:44px;padding:12px;font-size:14px}
+.booking-workflow{grid-column:1/-1;scroll-margin-top:30px}
+.booking-workflow>.well{background:#faf6f1;border:1px solid #eaded3;border-radius:10px;padding:24px;box-shadow:none}
+.booking-workflow form{background:#fff;border:1px solid #eaded3;border-radius:10px;padding:20px;margin:20px 0}
+.booking-workflow label{display:block;margin:14px 0 8px;font-size:14px}
+.booking-workflow .form-control{min-height:44px;font-size:15px}
+.booking-workflow input[type=checkbox]{accent-color:#a7472a}
+.booking-workflow form>.btn{margin-top:16px;min-height:44px;white-space:normal}
+.booking-workflow .table{font-size:14px;background:#fff}
+.booking-workflow h4{margin:24px 0 16px;color:#513c2c}
+.booking-passenger-drawer .guide-drawer-content{padding:24px}
+.booking-passenger-drawer h3{font-size:24px;color:#854329}
+.booking-passenger-drawer .guide-drawer-save .btn{min-height:44px;margin:0}
+@media(max-width:1100px){.booking-detail-grid{grid-template-columns:1fr}.booking-workflow{grid-column:auto}}
+@media(max-width:600px){.booking-detail-heading{flex-direction:column}.booking-detail-heading,.booking-detail-card{padding:16px}.booking-detail-facts{grid-template-columns:1fr}.booking-workflow>.well{padding:12px}.booking-workflow form{padding:14px}.booking-workflow .form-control{font-size:16px}.booking-money>div{flex-wrap:wrap;gap:8px}}
+@media print{.booking-detail-page .no-print,.booking-detail-page .booking-detail-actions,.booking-detail-page .booking-workflow form,.booking-detail-page .guide-editor-drawer{display:none!important}.booking-detail-grid{display:block}.booking-detail-card{margin-bottom:16px}.booking-detail-page{margin:0!important}.booking-table-wrap{overflow:visible}}

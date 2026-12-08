@@ -1,0 +1,58 @@
+.pastel-order .order-next-action{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px;margin:20px 0;border:1px solid #ddd0fa;border-radius:18px;background:linear-gradient(120deg,#f1eaff,#fff)}
+.pastel-order .order-next-action h2{font-size:22px;line-height:1.4;color:#302047;margin:8px 0}.pastel-order .order-next-action p{font-size:14px;line-height:1.8;color:#665773;margin:0}.pastel-order .order-next-action p strong{font-size:20px;color:#6334cc;white-space:nowrap}.pastel-order .order-next-action .button{flex-shrink:0;font-size:13px;border-radius:12px}
+.pastel-order .order-demo-note{padding:12px 16px;background:#fff4df;border-radius:10px;color:#785316;font-size:12px;line-height:1.8}
+.pastel-order .order-card{font-size:14px;line-height:1.8}.pastel-order .order-card p,.pastel-order .order-card label{font-size:14px}.pastel-order .order-card small,.pastel-order .trip-detail-grid dt{font-size:12px;color:#71617f}
+.pastel-order .order-disclosure>summary{cursor:pointer;font-size:16px;font-weight:700;color:#38254b;padding:2px 0}.pastel-order .order-disclosure>summary span{font-size:12px;font-weight:400;color:#746380;margin-left:10px}.pastel-order .order-disclosure[open]>summary{margin-bottom:18px}
+.pastel-order .order-card .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 16px;border-radius:11px;border:1px solid #d9cbea;background:#f5efff;color:#6136b7;font:inherit;font-size:13px;cursor:pointer;margin-top:10px}.pastel-order .order-card .btn-primary{background:#6941df;border-color:#6941df;color:white}.pastel-order .order-card .btn-outline-danger{color:#a5344d;background:#fff7f8;border-color:#e9bfc9}
+.pastel-order .order-card .form-control{box-sizing:border-box;width:100%;border:1px solid #ded3ef;border-radius:10px;padding:12px;background:white;font:inherit}.pastel-order .order-disclosure summary:focus-visible{outline:3px solid #aa8ae8;outline-offset:4px}
+.pastel-order #order-payment,.pastel-order #trip-pickup{scroll-margin-top:110px}.pastel-order .order-finance .finance-remaining dd{font-size:26px;color:#6941df}.pastel-order .order-sidebar{min-width:0}.pastel-order .order-next-action>div{min-width:0}
+@media(max-width:760px){.pastel-order .order-next-action{flex-direction:column;align-items:stretch;padding:20px;gap:16px}.pastel-order .order-next-action h2{font-size:20px}.pastel-order .order-next-action .button{white-space:normal;text-align:center}.pastel-order .order-progress{flex-wrap:wrap}.pastel-order .order-progress li{flex:1 1 40%}.pastel-order .order-card{overflow-wrap:anywhere}}
+/* Keep filled action links readable despite the generic card link color. */
+.pastel-order .order-main a.button,
+.pastel-order .order-main a.button:visited,
+.pastel-order .order-main a.button:hover,
+.pastel-order .order-main a.button:focus,
+.pastel-order .order-main a.button:active{color:#fff}
+.pastel-order .order-main a.button-white,
+.pastel-order .order-main a.button-white:visited,
+.pastel-order .order-main a.button-white:hover,
+.pastel-order .order-main a.button-white:focus{color:#5339af}
+/* Order detail: clear hierarchy, compact overview and accessible controls. */
+.pastel-order .order-main{max-width:1200px;padding-top:28px}
+.pastel-order .order-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;padding:30px 32px;border:1px solid #e5def4;background:linear-gradient(115deg,#fff 35%,#f0eaff);box-shadow:0 8px 30px #38246606;border-radius:22px;margin:18px 0 16px}
+.pastel-order .order-heading h1{font-size:clamp(24px,3vw,34px);line-height:1.3;letter-spacing:-.7px;margin:10px 0 14px;max-width:760px}
+.pastel-order .eyebrow{font-size:10px;font-weight:700;letter-spacing:1.5px;color:#7047ce}
+.pastel-order .order-hero-status{display:flex;gap:8px;flex-wrap:wrap}
+.pastel-order .order-badge{font-size:12px;padding:6px 12px;font-weight:600}
+.pastel-order .order-support-link{padding:11px 16px;border:1px solid #d9ccef;border-radius:12px;color:#623bc0;font-size:13px;font-weight:600;background:#ffffffb8;text-decoration:none}
+.pastel-order .order-hero-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0;padding-top:22px;border-top:1px solid #e8e0f3}
+.pastel-order .order-hero-facts dt{font-size:12px;color:#776c88;font-weight:400;margin-bottom:7px}
+.pastel-order .order-hero-facts dd{font-size:14px;font-weight:650;margin:0;color:#302344;overflow-wrap:anywhere}
+.pastel-order .order-progress{background:transparent;padding:8px 0;gap:12px;margin:0 0 18px;border-radius:0}
+.pastel-order .order-progress li{background:transparent;border-radius:0;font-size:12px;padding:10px 8px;border-bottom:2px solid #e6e0ef}
+.pastel-order .order-progress li.complete{background:transparent;border-color:#855be7;color:#6236c0}
+.pastel-order .order-next-action{padding:22px 26px;margin:0 0 16px;border-radius:16px;border:1px solid #d9ccf3;border-left:4px solid #7845dc;background:#f5f0ff;gap:20px}
+.pastel-order .order-next-action h2{font-size:22px;margin:6px 0}
+.pastel-order .order-next-action .button{padding:13px 18px;min-height:44px}
+.pastel-order .order-demo-note{font-size:12px;margin:12px 0 20px;border:1px solid #f2e4c7}
+.pastel-order .order-section-nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 18px}
+.pastel-order .order-section-nav a{padding:9px 15px;border:1px solid #e5deef;border-radius:10px;background:#fff;color:#635375;font-size:13px;text-decoration:none;min-height:40px}
+.pastel-order .order-section-nav a:hover{border-color:#9776df;background:#f4eeff;color:#6236c0}
+.pastel-order .order-layout{grid-template-columns:minmax(0,1fr) 350px;gap:24px}
+.pastel-order .order-card{border:1px solid #e8e2f0;border-radius:18px;padding:26px;margin-bottom:20px;box-shadow:0 3px 14px #33214c03}
+.pastel-order .order-card h2{font-size:19px}.pastel-order .order-tour>h3{font-size:23px;line-height:1.4}
+.pastel-order .trip-group-status{background:#f8f6fc;border-radius:10px;padding:2px 14px;margin:14px 0 22px}
+.pastel-order .trip-detail-grid{gap:22px}.pastel-order .trip-detail-grid dd{font-size:14px}
+.pastel-order .order-finance{border-top:3px solid #7950d5}.pastel-order .order-finance dl>div{font-size:13px;padding:13px 0}
+.pastel-order .order-finance .finance-total{padding:14px 12px}.pastel-order .finance-total dd{font-size:23px}
+.pastel-order .order-disclosure{padding:20px 24px}.pastel-order .order-disclosure>summary{min-height:28px;line-height:1.7}
+.pastel-order .pickup-quote-card{border-radius:18px!important;border-color:#e8e2f0!important;font-size:14px;line-height:1.8}
+.pastel-order .pickup-quote-card h2{margin:0 0 12px}.pastel-order .pickup-quote-card .pickup-quote-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px;background:#faf8ff;border-radius:12px}
+.pastel-order .pickup-quote-info dt{font-size:12px;color:#786d87}.pastel-order .pickup-quote-info dd{margin:4px 0 0;overflow-wrap:anywhere}
+.pastel-order .pickup-quote-card .btn{display:inline-flex;padding:11px 16px;min-height:44px;border:1px solid #dfd5ee;border-radius:10px;background:#f3edfc;color:#6236c0;font:inherit;cursor:pointer;margin-top:10px}
+.pastel-order .pickup-quote-card .btn-primary{background:#6941df;color:#fff}
+.pastel-order .pickup-quote-card .form-control{width:100%;box-sizing:border-box;padding:11px;border:1px solid #ded3ef;border-radius:9px;font:inherit}
+.pastel-order #order-details,.pastel-order #order-passengers{scroll-margin-top:110px}
+.pastel-order .order-main a:focus-visible,.pastel-order .order-main button:focus-visible{outline:3px solid #ae8be8;outline-offset:3px}
+@media(max-width:960px){.pastel-order .order-layout{grid-template-columns:minmax(0,1fr)}.pastel-order .order-sidebar{position:static}.pastel-order .order-hero-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pastel-order .order-main{padding-left:16px;padding-right:16px}.pastel-order .order-heading{padding:22px 20px;gap:18px;grid-template-columns:1fr}.pastel-order .order-support-link{justify-self:start}.pastel-order .order-hero-facts{gap:18px}.pastel-order .order-progress{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pastel-order .order-progress li{padding:9px 0;font-size:11px}.pastel-order .order-next-action{padding:20px}.pastel-order .order-card{padding:20px}.pastel-order .order-section-nav{gap:6px}.pastel-order .order-section-nav a{font-size:12px;padding:9px 11px}.pastel-order .pickup-quote-card .pickup-quote-info{grid-template-columns:1fr}.pastel-order .order-next-action .button{width:100%;box-sizing:border-box}}

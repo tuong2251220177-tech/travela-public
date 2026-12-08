@@ -1,0 +1,83 @@
+body .site-header .account-menu .account-link {
+    color: #a7472a;
+    background: #f7ece4;
+    border-color: #e5c9b8;
+}
+
+body .site-header .account-menu[open] .account-link {
+    color: #fff;
+    background: #a7472a;
+    border-color: #a7472a;
+}
+
+body .site-header .account-menu .account-menu-panel {
+    background: #fff;
+    border-color: #e5d8ce;
+    box-shadow: 0 16px 45px #352a231c;
+}
+
+body .site-header .account-menu .account-menu-panel > span {
+    color: #776457;
+    border-bottom-color: #eee3db;
+}
+
+body .site-header .account-menu .account-menu-panel a {
+    color: #514237;
+}
+
+body .site-header .account-menu .account-menu-panel a:hover,
+body .site-header .account-menu .account-menu-panel a:focus-visible {
+    color: #a7472a;
+    background: #f7ece4;
+}
+
+body .site-header .account-menu .account-link:focus-visible {
+    outline: 2px solid #a7472a;
+    outline-offset: 2px;
+}
+
+body.cinema-home:not(.header-scrolled) .site-header .account-menu .account-link {
+    color: #fff;
+    background: #ffffff15;
+    border-color: #ffffff50;
+}
+
+body.cinema-home:not(.header-scrolled) .site-header .account-menu .account-link:focus-visible {
+    outline-color: #fff;
+}
+
+body .site-header .desktop-nav a:hover,
+body .site-header .desktop-nav a:focus-visible,
+body .site-header .desktop-nav a.active,
+body .site-header .mobile-nav a:hover,
+body .site-header .mobile-nav a:focus-visible,
+body .site-header .account-menu-panel a:hover,
+body .site-header .account-menu-panel a:focus-visible {
+    color: #a7472a;
+    background: #f7ece4;
+}
+
+body .site-header .desktop-nav a:focus-visible,
+body .site-header .mobile-nav a:focus-visible,
+body .site-header .account-menu-panel a:focus-visible {
+    outline: 2px solid #a7472a;
+    outline-offset: 2px;
+}
+
+body.cinema-home:not(.header-scrolled) .site-header .desktop-nav a,
+body.cinema-home:not(.header-scrolled) .site-header .desktop-nav a:hover,
+body.cinema-home:not(.header-scrolled) .site-header .desktop-nav a:focus-visible,
+body.cinema-home:not(.header-scrolled) .site-header .desktop-nav a.active {
+    color: #fff;
+    background: transparent;
+    box-shadow: none;
+}
+
+body.cinema-home:not(.header-scrolled) .site-header .desktop-nav a.active {
+    box-shadow: inset 0 -2px #fff;
+    border-radius: 0;
+}
+
+body.cinema-home:not(.header-scrolled) .site-header .desktop-nav a:focus-visible {
+    outline-color: #fff;
+}

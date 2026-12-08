@@ -1,0 +1,140 @@
+body.pastel-home {
+    --primary: #087ca7;
+    --ink: #163249;
+    --muted: #5e7282;
+    --line: #dde9ee;
+    --page: #f8fbfc;
+    background: var(--page);
+    color: var(--ink);
+}
+
+.pastel-home .button {
+    background: #087ca7;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px #087ca721;
+}
+
+.pastel-home .button:hover { background: #066486; }
+.pastel-home .desktop-nav .active { background: #e8f5fa; color: #066486; }
+.pastel-home .support-link,
+.pastel-home .account-link,
+.pastel-home .menu-toggle { background: #edf7fa; color: #087ca7; border-color: #d7eaf1; }
+
+.pastel-home .pastel-hero {
+    min-height: 640px;
+    padding: 90px 0 140px;
+}
+
+.pastel-home .pastel-hero.pastel-hero-halong:before {
+    background: linear-gradient(90deg, #082c40ed, #103a51a6 48%, #103a5124);
+}
+
+.pastel-home .hero-copy { max-width: 720px; }
+.pastel-home .pastel-hero h1 { font-size: clamp(42px, 5.5vw, 76px); line-height: 1.14; letter-spacing: -2.5px; }
+.pastel-home .pastel-hero h1 span { color: #9fe6f1; }
+.pastel-home .pastel-kicker { color: #e1f7fb; border-color: #ffffff38; }
+.pastel-home .pastel-kicker:before { background: #9fe6f1; }
+.pastel-home .hero-buttons .button { background: #fff; color: #12516c; }
+.pastel-home .hero-buttons .button:hover { background: #dff5fa; }
+.pastel-home .hero-secondary { border-color: #ffffff70; }
+.pastel-home .hero-location { padding: 18px 22px; border: 1px solid #ffffff4d; border-radius: 16px; background: #082c4070; backdrop-filter: blur(10px); }
+
+.pastel-home .search-section { max-width: 1216px; margin-top: -58px; }
+.pastel-home .search-dock { padding: 28px; border-radius: 20px; border-color: #e0ebef; box-shadow: 0 18px 48px #173c5314; }
+.pastel-home .field-icon { background: #eaf6fa; color: #087ca7; }
+.pastel-home .search-field label { color: #546b7b; }
+.pastel-home .home-assurances { color: #536b7c; }
+.pastel-home .home-assurances i { color: #087ca7; }
+
+.home-quick-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 22px; font-size: 13px; }
+.home-quick-links > span { color: var(--muted); margin-right: 4px; }
+.home-quick-links a { display: inline-flex; align-items: center; gap: 18px; padding: 7px 15px; border: 1px solid #dbe8ee; border-radius: 30px; background: #fff; color: #28536b; }
+.home-quick-links a:hover { background: #e8f5fa; border-color: #087ca7; }
+
+.pastel-home .section { padding-top: 76px; padding-bottom: 76px; }
+.pastel-home .eyebrow { color: #087ca7; letter-spacing: 2px; }
+.pastel-home .section h2 { color: #163249; }
+.pastel-home .region-tabs { border-color: #dce8ee; border-radius: 30px; }
+.pastel-home .region-tabs button { border-radius: 24px; min-height: 42px; }
+.pastel-home .region-tabs button[aria-pressed=true] { background: #087ca7; color: #fff; }
+.pastel-home .pastel-tour-grid { gap: 24px; }
+.pastel-home .tour-card { border-color: #e0e9ee; border-radius: 20px; box-shadow: 0 5px 20px #173c5307; }
+.pastel-home .tour-card:hover { border-color: #b9d7e4; box-shadow: 0 16px 32px #173c5314; }
+.pastel-home .tour-image { height: 240px; }
+.pastel-home .tour-badge { background: #fffffff2; color: #165873; padding: 6px 12px; font-size: 11px; }
+.pastel-home .tour-body { padding: 22px; }
+.pastel-home .tour-meta { font-size: 12px; }
+.pastel-home .tour-card h3 { font-size: 18px; line-height: 1.5; min-height: 54px; }
+.pastel-home .tour-seats { color: #477363; font-size: 12px; }
+.pastel-home .tour-departure { color: #5e7282; font-size: 12px; }
+.pastel-home .tour-bottom { margin-top: auto; border-color: #e5edf1; gap: 12px; }
+.pastel-home .tour-bottom strong { color: #087ca7; font-size: 25px; }
+.pastel-home .tour-bottom small,
+.pastel-home .per-person { font-size: 11px; }
+.pastel-home .card-link { background: #edf7fa; color: #066486; font-size: 12px; padding: 10px 14px; border-radius: 10px; }
+.pastel-home .pastel-link { background: #e6f3f8; color: #066486; padding: 12px 24px; font-size: 13px; }
+
+.pastel-home .pastel-destinations { background: #edf6f9; }
+.pastel-home .destination-tile { min-height: 300px; border-radius: 18px; padding: 28px; transition: transform .2s; }
+.pastel-home .destination-tile:hover { transform: translateY(-4px); }
+.pastel-home .destination-tile:before { background: linear-gradient(0deg, #092c43ed, #092c4330 70%, transparent); }
+.pastel-home .destination-tile h3 { font-size: 28px; }
+.pastel-home .destination-tile small { color: #c4edf5; }
+.pastel-home .destination-tile p { font-size: 13px; color: #f0f8fc; }
+.pastel-home .destination-tile span { font-size: 12px; }
+.pastel-home .pastel-regions,
+.pastel-home .pastel-inspiration { background: #f8fbfc; }
+.pastel-home .region-card,
+.pastel-home .pastel-review { border: 1px solid #e0e9ee; border-radius: 18px; }
+.pastel-home .region-content p { color: #5e7282; font-size: 14px; }
+.pastel-home .why-card { background: #f2f8fa; border: 1px solid #e0edf2; border-radius: 16px; }
+.pastel-home .why-card > i { background: #dff1f7; color: #087ca7; }
+.pastel-home .why-card p { font-size: 14px; color: #5e7282; }
+.pastel-home .pastel-review { font-size: 14px; }
+.pastel-home .pastel-cta { border-radius: 24px; padding: 52px; }
+.pastel-home .pastel-cta:before { background: linear-gradient(90deg, #082c40ed, #0c52699e); }
+.pastel-home .pastel-cta .eyebrow { color: #b4e9f2; }
+.pastel-home .pastel-cta p { font-size: 15px; }
+.pastel-home .button-white { background: #fff; color: #12516c; }
+.pastel-home .button-white:hover { background: #dff5fa; }
+.pastel-home .site-footer { background: #102e42; }
+.pastel-home .footer-grid p,
+.pastel-home .footer-grid > div > a:not(.brand),
+.pastel-home .footer-bottom { color: #c2d5e0; }
+.pastel-home a:focus-visible,
+.pastel-home button:focus-visible,
+.pastel-home input:focus-visible,
+.pastel-home select:focus-visible { outline: 3px solid #249bbf; outline-offset: 4px; }
+
+@media (max-width: 1000px) {
+    .pastel-home .hero-location { display: none; }
+    .pastel-home .pastel-hero { min-height: 580px; }
+    .pastel-home .search-dock { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .pastel-home .search-field { border-right: 0; }
+}
+
+@media (max-width: 650px) {
+    .pastel-home .shell { padding-left: 20px; padding-right: 20px; }
+    .pastel-home .pastel-hero { min-height: 560px; padding: 58px 0 110px; }
+    .pastel-home .pastel-hero h1 { font-size: clamp(36px, 9vw, 52px); letter-spacing: -1.5px; }
+    .pastel-home .pastel-hero p { font-size: 15px; }
+    .pastel-home .hero-buttons { flex-wrap: wrap; }
+    .pastel-home .search-section { margin-top: -44px; }
+    .pastel-home .search-dock { padding: 20px; gap: 18px; }
+    .pastel-home .search-field:first-child,
+    .pastel-home .search-dock > .button { grid-column: 1 / -1; }
+    .pastel-home .search-field input,
+    .pastel-home .search-field select { font-size: 16px; }
+    .pastel-home .home-assurances { justify-content: flex-start; gap: 10px; }
+    .home-quick-links { justify-content: flex-start; font-size: 12px; }
+    .home-quick-links > span { flex-basis: 100%; }
+    .pastel-home .section { padding-top: 48px; padding-bottom: 48px; }
+    .pastel-home .section-heading { align-items: flex-start; flex-direction: column; }
+    .pastel-home .region-tabs { width: 100%; justify-content: space-between; }
+    .pastel-home .region-tabs button { padding: 9px 10px; }
+    .pastel-home .tour-image { height: 230px; }
+    .pastel-home .tour-card h3 { min-height: 0; }
+    .pastel-home .destination-tile { min-height: 260px; }
+    .pastel-home .pastel-cta { padding: 28px; }
+    .pastel-home .why-grid { grid-template-columns: 1fr; }
+}

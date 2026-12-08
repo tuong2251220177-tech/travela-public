@@ -1,0 +1,21 @@
+.pickup-quote-card{color:#25213c;font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.pickup-quote-card .pickup-quote-heading{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.pickup-quote-card .pickup-quote-icon{display:grid;place-items:center;flex:0 0 48px;height:48px;border-radius:15px;background:#eee7ff;color:#6941df;font-size:20px}
+.pickup-quote-card .pickup-quote-eyebrow{color:#7957c5;font-size:10px;letter-spacing:1.5px;font-weight:700}
+.pickup-quote-card h2{font-size:20px;line-height:1.4;margin:4px 0}
+.pickup-quote-card .pickup-quote-status{display:inline-block;padding:6px 12px;border-radius:30px;background:#f1eaff;color:#6840ba;font-size:12px;font-weight:600}
+.pickup-quote-card .pickup-quote-caption{color:#777086;font-size:12px;margin:14px 0}
+.pickup-quote-card .pickup-quote-highlight{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:24px;background:linear-gradient(120deg,#f1eaff,#faf8ff);border:1px solid #e6dafb;border-radius:16px;margin:22px 0}
+.pickup-quote-highlight>div{display:flex;flex-direction:column;gap:6px}.pickup-quote-highlight span{font-size:12px;color:#756589}
+.pickup-quote-card .pickup-quote-price{font-size:32px;line-height:1.3;color:#693fce;letter-spacing:-1px}.pickup-quote-price small{font-size:20px;margin-left:3px}
+.pickup-quote-time{border-left:1px solid #dfd2f4;padding-left:24px}.pickup-quote-time strong{font-size:26px;line-height:1.5;color:#423253}
+.pickup-quote-card .pickup-quote-info{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin:24px 0}.pickup-quote-info dt{font-size:12px;font-weight:400;color:#81758d}.pickup-quote-info dd{font-size:14px;font-weight:600;margin:5px 0 0}
+.pickup-quote-card .pickup-quote-note{border-left:3px solid #a17be4;background:#faf8fe;border-radius:0 10px 10px 0;padding:14px 18px}.pickup-quote-note strong{font-size:13px}.pickup-quote-note p{margin:5px 0 0;white-space:pre-line}
+.pickup-quote-card .pickup-quote-consent{border-top:1px solid #eee7f7;padding-top:20px;margin-top:22px;font-size:13px;color:#71627e}
+.pickup-quote-actions{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 22px}
+.pickup-quote-card .btn{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:11px 20px;border:1px solid #dcd0ef;border-radius:11px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;background:#fff;color:#67469b;text-decoration:none}
+.pickup-quote-card .btn-primary{background:#6941df;border-color:#6941df;color:white;box-shadow:0 4px 12px #6941df20}.pickup-quote-card .btn:hover{filter:brightness(.96)}
+.pickup-quote-card button:focus-visible,.pickup-quote-card summary:focus-visible,.pickup-quote-card .form-control:focus-visible{outline:3px solid #a689e5;outline-offset:3px}
+.pickup-quote-card details{border-top:1px solid #eee7f7;padding-top:16px}.pickup-quote-card summary{font-size:13px;padding:5px 0}
+.pickup-quote-card label{font-size:12px;font-weight:600}.pickup-quote-card .form-control{display:block;box-sizing:border-box;width:100%;margin-top:7px;border:1px solid #ddd2ed;border-radius:10px;padding:12px;background:#fff;color:#352743;font:inherit;font-size:14px;min-height:44px}.pickup-quote-card textarea{resize:vertical;min-height:90px}
+@media(max-width:600px){.pickup-quote-card .pickup-quote-highlight,.pickup-quote-card .pickup-quote-info{grid-template-columns:1fr;gap:16px}.pickup-quote-time{border-left:0;border-top:1px solid #dfd2f4;padding:16px 0 0}.pickup-quote-card .pickup-quote-highlight{padding:18px}.pickup-quote-actions{flex-direction:column}.pickup-quote-card h2{font-size:18px}}

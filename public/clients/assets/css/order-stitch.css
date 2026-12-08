@@ -1,0 +1,127 @@
+body.pastel-order { --primary: #a7472a; --ink: #25211e; --muted: #746b64; --line: #e7e0d9; background: #faf8f5; color: var(--ink); }
+.pastel-order .brand .travela-brand-mark { filter: grayscale(1) sepia(1) saturate(3) hue-rotate(335deg); }
+.pastel-order .brand,
+.pastel-order .order-heading h1,
+.pastel-order .order-card h2,
+.pastel-order .order-tour > h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+.pastel-order .site-header { background: #faf8f5; border-color: #e7e0d9; }
+.pastel-order .header-actions > .button { display: none; }
+.pastel-order .site-header .header-actions .notification-bell,
+.pastel-order .site-header .account-link { background: #f8eee6; border-color: #e4cbbb; color: #a7472a; }
+.pastel-order .site-header .notification-badge { background: #a7472a; }
+.pastel-order .order-main { max-width: 1280px; padding-top: 24px; }
+.pastel-order .order-main > a { color: #746b64; font-size: 12px; }
+.pastel-order #payment-watch { color: #746b64; font-size: 12px; }
+.pastel-order #payment-watch p { margin: 8px 0; }
+.pastel-order .order-heading { background: transparent; border: 0; border-radius: 0; padding: 24px 0; box-shadow: none; }
+.pastel-order .order-heading h1 { color: #25211e; font-size: 38px; line-height: 1.3; margin: 10px 0; }
+.pastel-order .eyebrow { color: #a7472a; font-size: 10px; letter-spacing: 1.4px; }
+.pastel-order .order-tour-name { color: #746b64; font-size: 14px; margin: 0 0 14px; }
+.pastel-order .order-hero-facts { border-color: #e7e0d9; }
+.pastel-order .order-hero-facts dt { color: #817166; font-size: 11px; }
+.pastel-order .order-hero-facts dd { color: #47382d; }
+.pastel-order .order-support-link { color: #a7472a; background: #f3e9df; border-color: #e4cbbb; border-radius: 10px; }
+.pastel-order .order-badge { background: #f5e8db; color: #974329; border: 1px solid #ead3be; border-radius: 6px; }
+.pastel-order .payment-badge { background: #edf1eb; color: #426454; border-color: #d6e1d4; }
+.pastel-order .order-progress { background: #fff; border: 1px solid #eee7e0; border-radius: 16px; padding: 20px; margin: 8px 0 24px; }
+.pastel-order .order-progress li { color: #817166; font-size: 12px; }
+.pastel-order .order-progress li span { background: #f1ece6; color: #817166; border-color: #e7e0d9; border-radius: 6px; }
+.pastel-order .order-progress li.complete { color: #426454; }
+.pastel-order .order-progress li.complete span { background: #426454; color: #fff; border-color: #426454; }
+.pastel-order .order-next-action { background: #fcf1df; border: 1px solid #eedbbd; border-radius: 12px; padding: 24px; }
+.pastel-order .order-next-action h2 { color: #47382d; font-size: 22px; }
+.pastel-order .order-next-action p { color: #746b64; }
+.pastel-order .order-next-action p strong { color: #a7472a; }
+.pastel-order .button,
+.pastel-order .order-card .btn-primary { background: #a7472a; border-color: #a7472a; color: #fff; border-radius: 10px; box-shadow: none; }
+.pastel-order .button:hover,
+.pastel-order .order-card .btn-primary:hover { background: #87391f; }
+.pastel-order .order-section-nav a { color: #746b64; border-color: #e7e0d9; background: #fff; border-radius: 10px; }
+.pastel-order .order-section-nav a:hover { color: #a7472a; border-color: #c65d3b; background: #fbf2eb; }
+.pastel-order .order-layout { grid-template-columns: minmax(0, 1fr) 345px; gap: 28px; }
+.pastel-order .order-card { border: 1px solid #eee7e0; border-radius: 16px; padding: 26px; background: #fff; box-shadow: 0 4px 16px #36251604; }
+.pastel-order .order-card h2 { color: #30271f; font-size: 25px; margin: 10px 0 20px; }
+.pastel-order .order-card h3,
+.pastel-order .order-card h4 { color: #47382d; }
+.pastel-order .order-card p { color: #746b64; line-height: 1.8; }
+.pastel-order .order-card a { color: #a7472a; }
+.pastel-order .trip-group-tag { background: #f3e9df; color: #974329; border-radius: 5px; }
+.pastel-order .trip-reference { color: #817166; }
+.pastel-order .trip-group-status { background: #f5f1ed; border-radius: 10px; }
+.pastel-order .trip-detail-grid { gap: 14px; }
+.pastel-order .trip-detail-grid > div { background: #faf8f5; padding: 14px; border-radius: 10px; }
+.pastel-order .trip-detail-grid dt { color: #817166; }
+.pastel-order .trip-detail-grid dd { color: #47382d; }
+.pastel-order .trip-payment-summary { background: #f5f1ed; border-color: #e7e0d9; border-radius: 10px; }
+.pastel-order .trip-money-grid dd,
+.pastel-order .trip-money-remaining dd { color: #a7472a; }
+.pastel-order .trip-payment-heading,
+.pastel-order .trip-payment-deadline { color: #974329; }
+.pastel-order .trip-contact,
+.pastel-order .trip-card-footer { border-color: #e7e0d9; }
+.pastel-order .order-sidebar { position: sticky; top: 100px; align-self: start; }
+.pastel-order .order-finance { border-top: 3px solid #c65d3b; padding: 22px; }
+.pastel-order .order-finance dl > div { border-color: #e7e0d9; padding: 12px 0; }
+.pastel-order .order-finance dt { color: #746b64; font-size: 12px; }
+.pastel-order .order-finance dd { color: #47382d; font-size: 14px; }
+.pastel-order .order-finance .finance-total { background: #f5f1ed; padding: 14px 12px; border-radius: 10px; }
+.pastel-order .order-finance .finance-total dd { color: #25211e; font-size: 22px; }
+.pastel-order .order-finance .finance-pay-now { display: block; background: #fbf2eb; padding: 16px 12px; border-radius: 10px; }
+.pastel-order .order-finance .finance-pay-now dd { color: #a7472a; font-size: 27px; margin: 8px 0 0; }
+.pastel-order .order-finance .finance-remaining dd { font-size: 20px; color: #a7472a; }
+.pastel-order .order-deadline { background: #fcf1df; color: #8b631b; border-radius: 8px; font-size: 12px; }
+.pastel-order .order-bank-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 20px; align-items: start; padding: 18px; border: 1px solid #e7e0d9; border-radius: 12px; background: #faf8f5; }
+.pastel-order .order-bank-layout > img { width: 100%; height: auto; background: #fff; border-radius: 10px; }
+.pastel-order .transfer-details { min-width: 0; }
+.pastel-order .transfer-details p { margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid #e7e0d9; }
+.pastel-order .transfer-details small { display: block; color: #817166; font-size: 11px; }
+.pastel-order .transfer-details strong { display: block; overflow-wrap: anywhere; font-size: 14px; color: #47382d; }
+.pastel-order .transfer-details button { background: #f3e4d9; border: 1px solid #e4cbbb; color: #974329; border-radius: 6px; padding: 6px 10px; margin-top: 6px; min-height: 32px; }
+.pastel-order .order-proof-form { margin-top: 28px; padding-top: 24px; border-top: 1px solid #e7e0d9; }
+.pastel-order .order-proof-form h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 23px; font-weight: 500; }
+.pastel-order .order-proof-note { font-size: 13px; }
+.pastel-order .order-card .form-control { background: #faf8f5; border-color: #e5ddd5; border-radius: 10px; color: #47382d; }
+.pastel-order input[type=file]::file-selector-button { background: #f3e4d9; border: 0; border-radius: 6px; color: #974329; padding: 10px 12px; margin-right: 10px; cursor: pointer; }
+.pastel-order .order-card .btn:not(.btn-primary):not(.btn-outline-danger) { background: #f3e9df; color: #974329; border-color: #e4cbbb; }
+.pastel-order .trip-preparation-notice { background: #f5f1ed; border-color: #e7e0d9; border-radius: 10px; }
+.pastel-order .order-disclosure > summary { color: #47382d; }
+.pastel-order .order-disclosure > summary span { color: #817166; }
+.pastel-order .order-passenger { border-color: #e7e0d9; }
+.pastel-order .order-passenger > span { background: #f3e4d9; color: #974329; }
+.pastel-order .pickup-quote-card { background: #fff !important; border-color: #e7e0d9 !important; border-radius: 16px !important; }
+.pastel-order .pickup-quote-card .pickup-quote-info { background: #f5f1ed; }
+.pastel-order .pickup-quote-card .btn-primary { background: #a7472a; border-color: #a7472a; color: #fff; }
+.pastel-order .site-footer { background: #191919; }
+.pastel-order .order-main a:focus-visible,
+.pastel-order .order-main button:focus-visible,
+.pastel-order .order-main input:focus-visible,
+.pastel-order .order-main summary:focus-visible { outline: 2px solid #c65d3b; outline-offset: 3px; }
+.pastel-order .order-main { padding-top: 18px; }
+.pastel-order .order-heading { padding: 16px 0; margin-bottom: 12px; gap: 16px 24px; }
+.pastel-order .order-heading h1 { font-size: 34px; margin: 8px 0; }
+.pastel-order .order-hero-facts { margin-top: 8px; padding-top: 16px; }
+.pastel-order .order-progress { padding: 14px 18px; margin-bottom: 18px; }
+.pastel-order .order-progress li { background: #faf8f5; border-color: #e7e0d9; }
+.pastel-order .order-progress li.complete { background: #edf1eb; border-color: #426454; }
+.pastel-order .order-progress li:after { background: #e7e0d9; border-color: #e7e0d9; }
+.pastel-order .order-progress li.complete:after { background: #426454; border-color: #426454; }
+.pastel-order .order-next-action { margin-block: 16px; padding: 20px 24px; }
+.pastel-order .trip-group-status { border-left-color: #c65d3b; }
+.pastel-order .trip-detail-grid dt i,
+.pastel-order .order-card h2 i { color: #a7472a; }
+.pastel-order .transfer-details p { background: #f1ece6; padding-right: 74px; }
+.pastel-order .order-card .alert-info { background: #f5ede4; color: #665346; border: 1px solid #e4cbbb; }
+.pastel-order .trip-preparation-notice strong,
+.pastel-order .trip-preparation li { color: #665c54; }
+.pastel-order .order-card small,
+.pastel-order .trip-detail-grid dt,
+.pastel-order .trip-detail-grid dd small,
+.pastel-order .transfer-details small,
+.pastel-order .order-deadline,
+.pastel-order .order-payment-date { font-size: 13px; color: #746b64; line-height: 1.7; }
+.pastel-order .order-finance dt { font-size: 13px; }
+.pastel-order .order-finance dl > div { padding-block: 10px; }
+.pastel-order .payment-badge,
+.pastel-order .payment-badge[data-state=pending] { background: #fcf1df; color: #875b18; border-color: #ead6b0; }
+.pastel-order .payment-badge[data-state=confirmed] { background: #edf1eb; color: #426454; border-color: #d6e1d4; }
+.pastel-order .payment-badge[data-state=closed] { background: #f1efed; color: #746b64; border-color: #dfd9d2; }

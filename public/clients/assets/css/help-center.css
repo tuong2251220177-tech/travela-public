@@ -1,0 +1,58 @@
+.help-center-page { background: #faf8f5; color: #292621; }
+.help-center-page .site-header .desktop-nav a.active { color: #a7472a; background: #f6ece4; }
+.help-center-page [hidden] { display: none !important; }
+.help-center { max-width: 1180px; padding-top: 28px; padding-bottom: 60px; }
+.help-center a { color: #a7472a; }
+.help-breadcrumb { font-size: 12px; color: #625a52; }
+.help-center h1, .help-center h2 { font-family: 'Playfair Display', serif; color: #292621; }
+.help-center h1 { font-size: 36px; margin: 14px 0; }
+.help-center h2 { font-size: 24px; margin: 0 0 18px; }
+.help-center p, .help-center li { font-size: 14px; line-height: 1.8; color: #625a52; }
+.help-eyebrow { color: #a7472a; font-size: 11px; font-weight: 700; letter-spacing: 1.3px; }
+.help-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); text-align: left; margin: 20px 0 36px; border-radius: 16px; overflow: hidden; background: #f3eee8; }
+.help-hero-copy { padding: 36px; align-self: center; }
+.help-hero-photo, .help-side-photo { position: relative; margin: 0; overflow: hidden; }
+.help-hero-photo { min-height: 330px; }
+.help-hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 65%; }
+.help-hero-photo figcaption, .help-side-photo figcaption { position: absolute; bottom: 0; inset-inline: 0; padding: 36px 20px 16px; background: linear-gradient(transparent, #162821dd); color: white; font-size: 12px; font-weight: 600; }
+.help-side-photo { border-radius: 14px; margin-bottom: 20px; }
+.help-side-photo img { display: block; width: 100%; height: 220px; object-fit: cover; object-position: 38% center; }
+#help-search { max-width: 620px; margin: 24px auto 0; text-align: left; }
+#help-search label { display: block; font-size: 13px; margin-bottom: 8px; }
+#help-search > div { display: flex; gap: 8px; }
+#help-query { min-width: 0; flex: 1; padding: 14px; border: 1px solid #dfcfc2; background: white; border-radius: 9px; font: inherit; font-size: 14px; }
+#help-search button, .help-center .button { padding: 12px 18px; border: 0; border-radius: 9px; background: #a7472a; color: white; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; display: inline-block; }
+.help-section-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+#help-reset { background: transparent; border: 0; color: #a7472a; cursor: pointer; font: inherit; font-size: 13px; }
+.help-topics { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.help-topics a { display: flex; flex-direction: column; padding: 20px; border: 1px solid #eaded5; border-radius: 14px; background: white; color: #292621; gap: 9px; }
+.help-topics i { color: #a7472a; background: #f5ece5; padding: 12px; border-radius: 8px; align-self: flex-start; }
+.help-topics strong { font-size: 15px; }
+.help-topics span { color: #625a52; font-size: 13px; line-height: 1.7; }
+.help-topics a[aria-current], .help-topics a:hover { background: #f5ece5; border-color: #a7472a; }
+#help-results { font-size: 12px; margin: 24px 0; }
+.help-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.help-group, #cau-hoi { scroll-margin-top: 110px; }
+.help-group { margin-bottom: 30px; }
+.help-group h2 { font-size: 22px; }
+.help-group details { background: white; border: 1px solid #eaded5; border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+.help-group summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none; cursor: pointer; font-size: 15px; font-weight: 600; line-height: 1.7; }
+.help-group summary::-webkit-details-marker { display: none; }
+.help-group summary::after { content: '+'; flex: 0 0 28px; height: 28px; text-align: center; line-height: 28px; border-radius: 7px; background: #f3eee8; color: #a7472a; font-size: 20px; }
+.help-group details[open] summary::after { content: '−'; background: #a7472a; color: white; }
+.help-center-page .site-footer { background: #191919; color: #d8d1cb; }
+.help-group details[open] summary { color: #a7472a; margin-bottom: 14px; }
+.help-group ol { padding-left: 22px; }
+.help-notice { padding: 14px; border-radius: 8px; background: #fff3dc; }
+.help-sidebar section { border: 1px solid #eaded5; border-radius: 14px; padding: 24px; background: #f3eee8; margin-bottom: 20px; }
+.help-sidebar h2 { font-size: 22px; margin-top: 12px; }
+.help-contact { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; margin-top: 30px; padding: 32px; background: white; border: 1px solid #eaded5; border-radius: 16px; }
+.help-contact h2 { margin-top: 12px; }
+.help-contact address { display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 10px; background: #f3eee8; font-style: normal; font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.help-center-page .brand { font-family: 'Playfair Display', serif; }
+.help-center-page .travela-brand-mark { filter: grayscale(1) sepia(1) saturate(3) hue-rotate(335deg); }
+.help-center-page .site-header .header-actions > .button.small { display: none; }
+.help-center-page .site-header .support-link i { color: #a7472a; }
+.help-center-page .site-header .header-actions .notification-bell, .help-center-page .site-header .account-link { color: #a7472a; background: #f6ece4; border-color: #e5c6b4; }
+.help-center-page .site-header .notification-badge, .help-center-page .travela-ai-chat__toggle { background: #a7472a; }
+.help-center-page :focus-visible { outline: 2px solid #a7472a; outline-offset: 3px; }

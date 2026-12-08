@@ -1,0 +1,91 @@
+body.editorial-catalog { color: #191919; }
+.editorial-catalog .catalog-intro { background: radial-gradient(ellipse at 50% 40%, #faf8f5e6 0%, #faf8f5a6 28%, #faf8f500 65%), linear-gradient(180deg, #faf8f5b3 0%, #faf8f533 40%, #faf8f54d 65%, #faf8f5f2 100%), url('../images/hero/halong-gemini.svg') center 48% / cover no-repeat; padding: 24px 0 40px; text-align: center; }
+.editorial-catalog .catalog-breadcrumb { text-align: left; margin-bottom: 28px; font-size: 12px; }
+.editorial-catalog .catalog-intro h1 { color: #191919; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.15; font-weight: 500; letter-spacing: -1.5px; margin: 16px 0 20px; }
+.editorial-catalog .catalog-intro h1 em { color: #a7472a; font-weight: 500; }
+.editorial-catalog .catalog-intro p { max-width: 620px; color: #716860; margin: 0 auto 30px; font-size: 14px; line-height: 1.85; }
+.catalog-search { display: grid; grid-template-columns: 1fr 1fr 1fr 52px; align-items: center; border-radius: 999px; background: #fff; padding: 10px; box-shadow: 0 8px 24px #19191909; }
+.catalog-search > label { display: flex; align-items: center; gap: 14px; padding: 8px 22px; border-right: 1px solid #eee; margin: 0; min-width: 0; text-align: left; }
+.catalog-search > label:nth-child(3) { border: 0; }
+.catalog-search label > i { color: #c65d3b; }
+.catalog-search label > span { display: block; width: 100%; min-width: 0; font-size: 10px; color: #625d58; }
+.editorial-catalog .catalog-search select,
+.editorial-catalog .catalog-search input[type=date] { display: block !important; width: 100%; min-width: 0; border: 0 !important; box-shadow: none !important; border-radius: 0; background: transparent; padding: 6px 0; font-size: 14px; color: #191919; height: auto; }
+.editorial-catalog .catalog-search input:focus-visible,
+.editorial-catalog .catalog-search select:focus-visible { outline: 2px solid #c65d3b; outline-offset: 3px; }
+.catalog-search .nice-select { display: none !important; }
+.catalog-search button { width: 52px; height: 52px; border: 0; border-radius: 50%; background: #191919; color: #fff; }
+.catalog-search button:hover { background: #a7472a; }
+.catalog-intro-links { margin-top: 22px; justify-content: center; gap: 10px; }
+.editorial-catalog .catalog-intro-links a { background: transparent; border-color: #e4ddd5; color: #6e6257; font-size: 12px; padding: 8px 18px; }
+.editorial-catalog .catalog-intro-links a[aria-current],
+.editorial-catalog .catalog-intro-links a:hover { background: #f3e4d9; border-color: #e4c8b6; color: #944426; }
+.catalog-intro-links a[aria-current],
+.catalog-intro-links a:hover { background: #191919; border-color: #191919; }
+.editorial-catalog .catalog-content { grid-template-columns: 250px minmax(0, 1fr); gap: 30px; padding-top: 40px; }
+.catalog-filter-panel { border: 0; border-radius: 14px; box-shadow: 0 4px 20px #19191906; }
+.catalog-filter-panel summary { font-size: 15px; }
+.catalog-help { background: #191919; }
+.catalog-help a { background: #c65d3b; color: #fff; }
+.catalog-toolbar { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 24px; align-items: center; }
+.editorial-catalog .catalog-toolbar h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 17px; color: #191919; }
+.editorial-catalog .catalog-toolbar .eyebrow { font-size: 9px; }
+.editorial-catalog #sorting_tours { width: 170px; background: #f6f4f1; border: 0; }
+.editorial-catalog #tours-container > .catalog-card-column { width: 33.3333%; flex-basis: 33.3333%; }
+.editorial-catalog .tour-card { border: 0; border-radius: 14px; box-shadow: 0 4px 20px #19191906; }
+.editorial-catalog .tour-image { height: auto; aspect-ratio: 3 / 2; }
+.editorial-catalog .tour-badge { border-radius: 999px; background: #fff; color: #191919; font-size: 10px; }
+.editorial-catalog .tour-body { padding: 16px; }
+.editorial-catalog .tour-card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; color: #191919; line-height: 1.5; min-height: 48px; }
+.editorial-catalog .tour-meta { font-size: 11px; }
+.editorial-catalog .tour-bottom strong { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; }
+.editorial-catalog .tour-bottom { gap: 8px; }
+.editorial-catalog .card-link { font-size: 11px; background: #f2efeb; color: #191919; padding: 8px; }
+.editorial-catalog .card-link:hover { background: #191919; color: #fff; }
+.editorial-catalog .pagination-tours .page-link { border-radius: 50%; }
+.editorial-catalog .pagination-tours .active .page-link { background: #191919; border-color: #191919; }
+.catalog-consult { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin-bottom: 64px; background: #a7472a; color: #fff; padding: 36px; border-radius: 16px; }
+.editorial-catalog .catalog-consult h2 { color: #fff; font-size: 28px; }
+.catalog-consult p { margin: 8px 0 0; font-size: 14px; }
+.catalog-consult > a { flex-shrink: 0; background: #fff; color: #923c24; padding: 14px 22px; border-radius: 10px; font-weight: 700; }
+.editorial-catalog .catalog-content { padding-bottom: 28px; }
+.editorial-catalog .catalog-consult-wrap { margin-top: 12px; margin-bottom: 48px; }
+.editorial-catalog .catalog-consult { margin: 0; }
+.editorial-catalog .price-slider-range .ui-slider-handle { background: #c65d3b !important; border: 2px solid #fff !important; box-shadow: 0 0 0 1px #c65d3b; }
+.editorial-catalog .catalog-sidebar #price { color: #a7472a !important; font-size: 14px; }
+.editorial-catalog .radio-filter label { font-size: 14px; }
+.editorial-catalog .tour-meta { height: 38px; font-size: 12px; line-height: 1.5; overflow: hidden; }
+.editorial-catalog .tour-meta > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.editorial-catalog .tour-card h3 { height: 48px; min-height: 48px; }
+.editorial-catalog .tour-card h3 a { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.editorial-catalog .tour-departure { font-size: 12px; }
+.editorial-catalog .tour-badge { font-size: 12px; }
+.editorial-catalog .tour-bottom small,
+.editorial-catalog .per-person { font-size: 12px; }
+.editorial-catalog .card-link { font-size: 12px; min-height: 44px; }
+.editorial-catalog .site-footer .footer-grid p,
+.editorial-catalog .site-footer .footer-grid > div > a:not(.brand),
+.editorial-catalog .site-footer .footer-bottom { font-size: 13px; }
+.editorial-catalog .pagination-tours { margin-top: 4px; padding-block: 12px; }
+#catalog-active-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+#catalog-active-filters:not(:empty) { margin-top: 12px; }
+#catalog-active-filters button { border: 1px solid #e4c8b6; background: #fbede6; color: #944426; font-size: 12px; padding: 6px 12px; border-radius: 999px; min-height: 36px; }
+#catalog-active-filters button:hover { background: #f3ddd0; }
+@media (max-width: 1150px) {
+    .editorial-catalog #tours-container > .catalog-card-column { width: 50%; flex-basis: 50%; }
+    .catalog-toolbar { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 767px) {
+    .editorial-catalog .catalog-content { grid-template-columns: 1fr; }
+    .catalog-search { grid-template-columns: 1fr 1fr 48px; border-radius: 24px; gap: 16px 0; padding: 16px; }
+    .catalog-search > label { padding: 0 10px; }
+    .catalog-search > label:first-child { grid-column: 1 / -1; border: 0; border-bottom: 1px solid #eee; padding-bottom: 12px; }
+    .catalog-search > label:not(:first-child) > i { display: none; }
+    .catalog-search button { width: 48px; height: 48px; }
+    .editorial-catalog .catalog-search input[type=date],
+    .editorial-catalog .catalog-search select { font-size: 16px; }
+    .catalog-consult { flex-direction: column; align-items: flex-start; padding: 28px; }
+}
+@media (max-width: 540px) {
+    .editorial-catalog #tours-container > .catalog-card-column { width: 100%; flex-basis: 100%; }
+}

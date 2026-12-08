@@ -1,0 +1,44 @@
+.guides-page { background: #faf8f5; color: #292621; }
+.guides-main { max-width: 1180px; padding-top: 30px; padding-bottom: 60px; }
+.guides-main a { color: #a7472a; }
+.guides-breadcrumb { font-size: 12px; color: #625a52; margin-bottom: 34px; }
+.guides-eyebrow { color: #a7472a; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; }
+.guides-page h1, .guides-page h2 { font-family: 'Playfair Display', serif; color: #292621; }
+.guides-heading h1 { font-size: 36px; margin: 12px 0; }
+.guides-heading p { max-width: 760px; font-size: 15px; line-height: 1.8; color: #625a52; }
+.guides-count { margin: 26px 0 18px; font-size: 13px; color: #625a52; }
+.guides-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+.guide-card { display: flex; flex-direction: column; background: white; border: 1px solid #eaded5; border-radius: 14px; padding: 12px; overflow: hidden; }
+.guide-photo { display: block; width: 100%; height: 300px; object-fit: cover; object-position: center 25%; border-radius: 10px; }
+.guide-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: #f2e9df; color: #8a7261; font-size: 13px; }
+.guide-placeholder i { font-size: 56px; }
+.guide-card-body { display: flex; flex-direction: column; flex: 1; padding: 18px 8px 8px; }
+.guide-card h2 { font-size: 23px; margin: 10px 0; overflow-wrap: anywhere; }
+.guide-card p { color: #625a52; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
+.guide-languages { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+.guide-languages span { background: #f3eee8; border-radius: 6px; padding: 4px 8px; font-size: 13px; color: #625a52; }
+.guide-intro { min-height: 70px; }
+.guide-profile-open { margin-top: auto; width: 100%; cursor: pointer; padding: 12px 14px; border: 0; border-radius: 8px; background: #f6ece4; color: #a7472a; font: inherit; font-size: 14px; font-weight: 600; }
+.guide-profile-open:hover { background: #a7472a; color: white; }
+.guide-dialog { width: min(620px, calc(100vw - 48px)); max-height: 85vh; margin: auto; padding: 28px; border: 1px solid #eaded5; border-radius: 16px; background: #fff; color: #292621; overflow-y: auto; box-shadow: 0 20px 70px #0003; }
+.guide-dialog::backdrop { background: #201a16a6; }
+.guide-dialog-close { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+.guide-dialog-close button { background: #f6ece4; color: #a7472a; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; font: inherit; }
+.guide-dialog h3 { font-size: 15px; margin-top: 20px; }
+.guide-dialog p { white-space: pre-wrap; }
+.guide-dialog a { font-size: 14px; }
+body.guide-dialog-visible { overflow: hidden; }
+.guides-empty { grid-column: 1 / -1; padding: 40px; border: 1px solid #eaded5; background: white; border-radius: 14px; text-align: center; }
+.guides-support { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 36px; background: #f2e9df; border-radius: 16px; padding: 32px; margin-top: 38px; }
+.guides-support h2 { font-size: 28px; margin: 12px 0; }
+.guides-support p { max-width: 680px; font-size: 14px; line-height: 1.8; color: #625a52; }
+.guides-actions { display: flex; flex-direction: column; gap: 16px; align-items: center; font-size: 13px; }
+.guides-actions .guides-primary { padding: 13px 20px; border-radius: 9px; color: white; background: #a7472a; }
+.guides-page .brand { font-family: 'Playfair Display', serif; }
+.guides-page .travela-brand-mark { filter: grayscale(1) sepia(1) saturate(3) hue-rotate(335deg); }
+.guides-page .site-header .header-actions > .button.small { display: none; }
+.guides-page .site-header .support-link i { color: #a7472a; }
+.guides-page .site-header .header-actions .notification-bell, .guides-page .site-header .account-link { color: #a7472a; background: #f6ece4; border-color: #e5c6b4; }
+.guides-page .site-header .notification-badge, .guides-page .travela-ai-chat__toggle { background: #a7472a; }
+.guides-page .site-footer { background: #191919; color: #d8d1cb; }
+.guides-page :focus-visible { outline: 2px solid #a7472a; outline-offset: 3px; }

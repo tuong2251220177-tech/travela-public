@@ -1,0 +1,29 @@
+.recovery-card { display: grid; grid-template-columns: 40% 60%; max-width: 1140px; margin: auto; background: white; border: 1px solid #eaded5; border-radius: 18px; overflow: hidden; box-shadow: 0 12px 40px #47301e0b; }
+.recovery-story { padding: 36px; background: #f3eee8; display: flex; flex-direction: column; }
+.recovery-eyebrow { color: #a7472a; font-size: 11px; font-weight: 700; letter-spacing: 1.3px; }
+.recovery-story h2 { font: 600 30px/1.35 'Playfair Display', serif; margin: 22px 0 14px; }
+.recovery-story p { color: #625a52; margin: 0; }
+.recovery-story figure { position: relative; margin: 28px 0; border-radius: 12px; overflow: hidden; }
+.recovery-story img { width: 100%; height: 240px; object-fit: cover; object-position: center 65%; display: block; }
+.recovery-story figcaption { position: absolute; bottom: 0; inset-inline: 0; padding: 28px 16px 14px; background: linear-gradient(transparent, #182c27cf); color: white; font-size: 12px; font-weight: 700; }
+.recovery-story .recovery-safety { margin-top: auto; padding-top: 12px; border-top: 1px solid #dfcfc2; font-size: 13px; }
+.recovery-panel { padding: 30px 40px; }
+.recovery-panel .auth-header { margin-bottom: 30px; }
+.recovery-options { display: flex; gap: 6px; border: 0; padding: 6px; margin: 0 0 20px; background: #f3eee8; border-radius: 10px; }
+.recovery-options legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.recovery-options label { position: relative; flex: 1; margin: 0; cursor: pointer; }
+.recovery-options input { position: absolute; opacity: 0; width: 1px; min-height: 0; }
+.recovery-options span { display: block; padding: 12px 8px; border-radius: 7px; text-align: center; color: #625a52; font-size: 13px; }
+.recovery-options input:checked + span { background: white; color: #a7472a; box-shadow: 0 2px 6px #47301e0b; }
+.recovery-options input:focus-visible + span { outline: 2px solid #a7472a; outline-offset: 2px; }
+.recovery-tip { background: #faf8f5; padding: 14px; border-radius: 9px; color: #625a52; font-size: 14px; margin: 0 0 20px; }
+.recovery-hint { color: #625a52; font-size: 13px; margin: 8px 0 20px; }
+.recovery-panel .password-field { margin-bottom: 18px; }
+.recovery-support { background: #f3eee8; border-radius: 10px; padding: 18px; margin-top: 24px; }
+.recovery-support h2 { font-size: 15px; margin: 0 0 6px; }
+.recovery-support p { margin: 0; color: #625a52; font-size: 14px; }
+.recovery-support a[href^="tel:"] { white-space: nowrap; font-weight: 600; }
+.recovery-panel .auth-footer { display: flex; justify-content: space-between; gap: 16px; }
+.recovery-notice { background: #edf5ee; color: #28603b; padding: 14px; border-radius: 9px; font-size: 13px; }
+.recovery-notice.is-error { background: #fff0ed; color: #9d281c; }
+.recovery-notice p { margin: 0; }

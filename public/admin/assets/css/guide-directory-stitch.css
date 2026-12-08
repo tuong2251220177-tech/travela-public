@@ -1,0 +1,57 @@
+.assignment-stitch-page .guide-directory .x_panel{padding:24px}
+.guide-directory .x_content>form.row{background:#faf6f1;border-color:#eaded3}
+.guide-directory .x_title{border-color:#eaded3}
+.guide-directory .guide-account-details{background:#faf6f1;border:1px solid #dfcdbc}
+.guide-directory .guide-account-details>summary{background:#faf6f1;color:#854329;font-size:15px;min-height:52px}
+.guide-directory .guide-account-hint{font-size:13px;color:#76604f}
+.guide-directory .guide-account-form{border-color:#eaded3;background:#fff}
+.guide-directory .guide-account-details>summary:focus-visible,.guide-directory .guide-person-section>summary:focus-visible{outline:2px solid #a7472a;outline-offset:-3px}
+.guide-directory .language-options{border-color:#dfcdbc!important}
+.guide-directory input[type=checkbox]{accent-color:#a7472a}
+.guide-directory-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.guide-directory .btn{font-size:14px;min-height:40px;padding:9px 14px}
+.guide-directory .guide-directory-table th{font-size:14px}
+.guide-directory .guide-directory-table td{font-size:15px;border-color:#eaded3}
+.guide-directory .guide-directory-table small,.guide-directory .guide-assign-link,.guide-directory .guide-state,.guide-directory .guide-language-tags>span{font-size:13px}
+.guide-directory-table-wrap{overflow-x:auto;border:1px solid #eaded3;border-radius:10px;margin:24px 0}
+.guide-directory .guide-directory-table{width:100%;margin:0;min-width:800px}
+.guide-directory .guide-directory-table th{font-size:14px;padding:18px 16px}
+.guide-directory .guide-directory-table td{font-size:15px;padding:20px 16px;vertical-align:middle;overflow-wrap:anywhere;max-width:280px}
+.guide-directory-table small{display:block;margin-top:7px;color:#766f66;font-size:12px}
+.guide-table-identity{display:flex;align-items:center;gap:12px;min-width:180px}
+.guide-directory .guide-person-avatar{background:#f2ddbd;color:#794525;flex-shrink:0}
+.guide-language-tags{display:flex;flex-wrap:wrap;gap:6px}
+.guide-language-tags>span{font-size:12px;background:#f4eee7;padding:4px 8px;border-radius:5px;color:#68513d}
+.guide-directory .guide-state{font-size:13px;padding:7px 10px;display:inline-block;white-space:normal}
+.guide-directory .guide-state.is-active{background:#e8f2e9;color:#386547}
+.guide-directory .guide-state.is-disabled{background:#f2e6df;color:#8c4d30}
+.guide-assign-link{display:block;margin-top:8px;font-size:12px}
+.guide-editor-drawer{position:fixed;inset:0 0 0 auto;margin:0;width:680px;max-width:100vw;height:100dvh;max-height:100dvh;border:0;border-left:1px solid #eaded3;padding:0;background:#fff;color:#292722;overflow-y:auto}
+.guide-editor-drawer::backdrop{background:#29231e66}
+.guide-drawer-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px;background:#faf6f1;border-bottom:1px solid #eaded3}
+.guide-drawer-heading span{font-size:11px;color:#a7472a;letter-spacing:1px}
+.guide-drawer-heading h2{font:600 27px 'Playfair Display',serif;margin:8px 0 0}
+.guide-drawer-heading button{display:grid;place-items:center;flex-shrink:0;width:40px;height:40px;padding:0;border:1px solid #eaded3;border-radius:50%;background:#f4eee7;color:#854329;font-family:Arial,sans-serif;font-size:26px;font-weight:400;line-height:1;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.guide-drawer-heading button:hover{background:#eaded3;border-color:#d5bca8;color:#71371f}
+.guide-drawer-heading button:focus:not(:focus-visible){outline:none}
+.guide-drawer-heading button:focus-visible{outline:2px solid #a7472a;outline-offset:3px}
+.guide-editor-drawer .guide-person{border:0;border-radius:0;padding:24px;box-shadow:none}
+.guide-editor-drawer .guide-person-header{flex-wrap:wrap}
+.guide-editor-drawer .guide-person-section{border-color:#eaded3}
+.guide-editor-drawer .guide-person-section summary{background:#faf6f1;color:#794525;font-size:15px}
+.guide-editor-drawer .guide-person-edit{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px 0}
+.guide-editor-drawer .guide-person-edit>.form-group:has([name=description]),.guide-editor-drawer .guide-person-edit>.form-group:has([name=avatar]),.guide-editor-drawer .guide-person-edit>.form-group:has(.language-options),.guide-editor-drawer .guide-person-edit>.form-group:has([name=qualifications]){grid-column:1/-1}
+.guide-editor-drawer .form-control{font-size:15px;min-height:44px;border-color:#dfcdbc;background:#fcfaf8}
+.guide-editor-drawer label{font-size:14px;color:#544a40}
+.guide-editor-drawer .guide-person-overview{background:#faf6f1;border-color:#eaded3}
+.guide-editor-drawer .guide-person-overview span,.guide-editor-drawer .guide-person-overview strong{color:#655346}
+.guide-editor-drawer[open]{display:flex;flex-direction:column;overflow:hidden}
+.guide-drawer-heading{flex-shrink:0}
+.guide-drawer-content{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scroll-padding:20px}
+.guide-drawer-save{display:flex;flex-shrink:0;justify-content:flex-end;gap:12px;border-top:1px solid #eaded3;padding:16px 24px;background:#fff}
+.guide-avatar-preview{width:100px;height:100px;object-fit:cover;border-radius:10px;margin-top:12px}
+.guide-avatar-preview[hidden]{display:none}
+.guide-editor-drawer .guide-status-form{background:#faf6f1;border-color:#eaded3}
+.guide-editor-drawer .language-options{border-color:#dfcdbc!important}
+.guide-editor-drawer input[type=checkbox]{accent-color:#a7472a}
+@media(max-width:767px){.guide-directory .guide-directory-table{min-width:0}.guide-directory-table thead{display:none}.guide-directory-table tr{display:block;padding:12px;border-bottom:1px solid #eaded3}.guide-directory .guide-directory-table td{display:block;max-width:none;border:0;padding:8px}.guide-directory-table td::before{content:attr(data-label);display:block;font-size:12px;color:#766f66;margin-bottom:5px}.guide-editor-drawer .guide-person-edit{grid-template-columns:1fr}.guide-editor-drawer .guide-person-edit>.form-group{grid-column:1!important}.guide-editor-drawer .form-control{font-size:16px}.guide-editor-drawer .btn{min-height:44px}}

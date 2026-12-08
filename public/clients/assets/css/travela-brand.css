@@ -1,0 +1,6 @@
+/* Display the supplied compass mark without the surrounding image whitespace. */
+body .brand .travela-brand-mark,body .site_title .travela-brand-mark{display:inline-block;width:42px;height:42px;flex:0 0 42px;border-radius:50%;background-image:url('../images/brand/travela-logo.svg');background-size:315.08% auto;background-position:21.17% 50%;background-repeat:no-repeat;vertical-align:middle}
+body .brand{gap:10px;white-space:nowrap}
+body .site_title .travela-brand-mark{width:34px;height:34px;margin-right:8px}
+body .site_title .brand-period{display:none}
+@media(max-width:600px){body .brand .travela-brand-mark{width:36px;height:36px;flex-basis:36px}}
